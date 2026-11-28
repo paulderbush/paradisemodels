@@ -140,7 +140,9 @@ const AIRA_DATA = {
 const ANASTASIIA_DATA = {
   id: 9993, real: true, vip: false, folder: 'models/Anastasiia', slug: 'anastasiia',
   name: 'Anastasiia', age: 25, height: 168, weight: 55,
-  nationality: 'French', station: "Earl's Court", city: 'London',
+  nationality: 'French', city: 'Paris',
+  // Temporary relocation — client said she's back in London Dec 5th.
+  travelNote: 'Based in Paris until December 5th — then back in London',
   rateHour: 1000, extraHourPrice: 600,
   color: ['rgba(180,90,120,0.4)', 'rgba(110,40,70,0.7)'],
   initials: 'AN',
@@ -10020,7 +10022,7 @@ const APELSINA_DATA = {
 const HERLEEN_DATA = {
   id: 9710, real: true, vip: false, folder: 'models/Herleen', slug: 'herleen',
   name: 'Herleen', age: 28, height: 170, weight: 51,
-  nationality: 'Polish', city: 'London',
+  nationality: 'Polish', city: 'Zurich',
   rateHour: 600, extraHourPrice: 400,
   color: ['rgba(160,130,190,0.4)', 'rgba(100,70,140,0.7)'],
   initials: 'HE',
@@ -10055,7 +10057,7 @@ const HERLEEN_DATA = {
     {label: 'Overnight', price: 3000},
   ],
   description: [
-    "Herleen is a sultry 28-year-old Polish beauty based in London, standing 170 cm tall with a curvy, enhanced 34D figure, brown eyes and brunette hair.",
+    "Herleen is a sultry 28-year-old Polish beauty based in Zurich, standing 170 cm tall with a curvy, enhanced 34D figure, brown eyes and brunette hair.",
     "An occasional smoker with tattoos, Herleen is bisexual and loves a playful, party-ready energy. She speaks English and Polish, and is equally happy on a one-on-one date or welcoming couples.",
   ],
   reviews: [],
@@ -10636,7 +10638,7 @@ const SHARON_DATA = {
 const ELBE_DATA = {
   id: 9693, real: true, vip: false, folder: 'models/Elbe', slug: 'elbe',
   name: 'Elbe', age: 28, height: 175, weight: 60,
-  nationality: 'German', station: 'Marylebone', city: 'London',
+  nationality: 'German', city: 'Zurich',
   rateHour: 1000, extraHourPrice: 500,
   color: ['rgba(180,150,120,0.4)', 'rgba(120,90,60,0.7)'],
   initials: 'EL',
@@ -10675,7 +10677,7 @@ const ELBE_DATA = {
     {label: 'Overnight', price: 4000},
   ],
   description: [
-    "Elbe is a striking 28-year-old German beauty based in Marylebone, standing 175 cm tall with an enhanced 36DD figure, blue eyes and light brown hair.",
+    "Elbe is a striking 28-year-old German beauty based in Zurich, standing 175 cm tall with an enhanced 36DD figure, blue eyes and light brown hair.",
     "A non-smoker with a tattoo and piercings, Elbe is bisexual and brings a confident, playful energy to every meeting. Fluent in English and German, she's equally at home with an incall or outcall booking.",
   ],
   reviews: [],
