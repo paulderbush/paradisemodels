@@ -1183,8 +1183,12 @@
     "photoCount": 5,
     "videoCount": 3
   },
-  "models/Thaena": {
-    "photoCount": 17,
+  "models/Onda": {
+    "photoCount": 11,
+    "videoCount": 0
+  },
+  "models/Roderica": {
+    "photoCount": 20,
     "videoCount": 0
   },
   "vip-models/Ksenia": {
