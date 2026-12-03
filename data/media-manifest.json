@@ -779,10 +779,6 @@
     "photoCount": 16,
     "videoCount": 0
   },
-  "models/Vera": {
-    "photoCount": 14,
-    "videoCount": 0
-  },
   "models/Marsalina": {
     "photoCount": 19,
     "videoCount": 0
@@ -1189,6 +1185,22 @@
   },
   "models/Roderica": {
     "photoCount": 20,
+    "videoCount": 0
+  },
+  "models/Anitka": {
+    "photoCount": 18,
+    "videoCount": 0
+  },
+  "models/Laverca": {
+    "photoCount": 19,
+    "videoCount": 0
+  },
+  "models/Mereya": {
+    "photoCount": 14,
+    "videoCount": 0
+  },
+  "models/Bogdana": {
+    "photoCount": 19,
     "videoCount": 0
   },
   "vip-models/Ksenia": {
