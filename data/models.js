@@ -11154,13 +11154,17 @@ const AURORA_DATA = {
   cats: [],
   svcs: [],
   extraSvcs: [],
-  // Client gave "1000 euro/hour" — converted to GBP at roughly
-  // EUR->GBP 0.87 (data/models.js stores every price in GBP; re-check
-  // this conversion if the client meant an exact GBP figure). Only a
-  // single 1 Hour rate was given, applied here to both incall and
-  // outcall.
-  incallRates: [{label: '1 Hour', price: 870}],
-  outcallRates: [{label: '1 Hour', price: 870}],
+  // Client gave "1000 euro/hour" exactly — data/models.js stores every
+  // price in GBP, and the site converts GBP -> visitor currency live
+  // (assets/currency.js, rounding up to the nearest 10) using the
+  // day's actual GBP->EUR rate rather than a fixed approximation, so
+  // this GBP figure was picked to land on exactly €1,000 at today's
+  // live rate (~1 GBP = 1.1986 EUR on 2026-12-06). Re-check this value
+  // if the live rate has since moved and the client wants €1,000 to
+  // keep showing exactly. Only a single 1 Hour rate was given, applied
+  // here to both incall and outcall.
+  incallRates: [{label: '1 Hour', price: 834}],
+  outcallRates: [{label: '1 Hour', price: 834}],
   description: [],
   reviews: [],
 };
