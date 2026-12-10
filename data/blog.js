@@ -9,7 +9,7 @@ const BLOG_POSTS = [
     slug: 'escort-agency-vs-dating-apps-why-paradise-models-is-the-safer-choice',
     title: 'Escort Agency vs. Dating Apps: Why Paradise Models Is the Safer Choice',
     excerpt: 'Dating apps and sugar dating sites promise an easy meet, but fake profiles, catfishing and no-shows are the norm. Here\'s why an established escort agency like Paradise Models is the safer, more reliable alternative.',
-    date: '2026-12-10',
+    date: '2026-12-01',
     image: 'escort-agency-vs-dating-apps-why-paradise-models-is-the-safer-choice.webp',
     published: true,
     intro: [
