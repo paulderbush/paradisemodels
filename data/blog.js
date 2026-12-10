@@ -6,10 +6,57 @@
 // for any post with no sections.
 const BLOG_POSTS = [
   {
+    slug: 'slavic-or-brazilian-escorts-which-should-you-choose',
+    title: 'Slavic or Brazilian Escorts: Which Should You Choose?',
+    excerpt: 'Slavic or Brazilian — it\'s one of the most common questions clients ask when browsing our roster. Here\'s how the two styles actually differ, and how to decide which suits your evening.',
+    date: '2026-12-07',
+    image: 'slavic-or-brazilian-escorts-which-should-you-choose.webp',
+    published: true,
+    intro: [
+      "It's one of the first questions a lot of clients ask when they start browsing our <a href=\"/models/\">roster</a>: Slavic or Brazilian? Both are among our most requested categories, and for good reason — they genuinely offer two different kinds of evening, not just two different accents.",
+      "Here's an honest look at what sets them apart, so you can pick the companion who actually suits your plans rather than guessing from a photo.",
+    ],
+    sections: [
+      {
+        heading: 'Brazilian Companions: Warmth, Energy and an Open Mind',
+        id: 'brazilian-companions-warmth-energy-and-an-open-mind',
+        paragraphs: [
+          "Our Brazilian companions are consistently some of the most booked on the roster, and the reason comes up again and again in client feedback: warmth. There's an ease and playfulness to a Brazilian companion that suits a livelier evening particularly well — dancing, a late dinner that turns into a longer night, or simply a date that doesn't feel formal from the first minute.",
+          'That openness extends to the booking itself. A noticeably higher share of our Brazilian companions list themselves as bisexual and are comfortable with <strong>DUO</strong> and <strong>Bi DUO</strong> bookings than on the roster generally, which makes this category the natural first stop for clients planning an evening with a partner or a second companion rather than a solo date.',
+        ],
+      },
+      {
+        heading: 'Slavic Companions: Polish, Discretion and Elegance',
+        id: 'slavic-companions-polish-discretion-and-elegance',
+        paragraphs: [
+          "Our Russian and Ukrainian companions tend to suit a different kind of evening — one built around conversation, presentation and a more reserved, classic sense of elegance. Clients booking for a business dinner, a gallery opening or any occasion where appearances matter often gravitate here specifically because the tone feels more composed from the outset.",
+          "That doesn't mean less adventurous, just differently paced — many of our Slavic companions are every bit as open-minded once an evening is properly underway, it simply tends to build rather than start there. If your evening calls for someone who can hold her own at a formal dinner and still surprise you afterward, this is usually the category to start with.",
+        ],
+      },
+      {
+        heading: "It's Not Really Either/Or",
+        id: 'its-not-really-either-or',
+        paragraphs: [
+          "These are tendencies across a large roster, not a rule for every individual companion — we have Brazilian companions who are formal and reserved, and Slavic companions who are exactly as playful as any stereotype of Brazil. The categories are a useful starting filter, not a substitute for reading an actual profile.",
+          "The honest answer for a lot of clients is that it depends entirely on the evening you're planning, not a fixed preference — which is exactly why our roster covers both, in depth, rather than leaning into just one.",
+        ],
+      },
+      {
+        heading: 'How to Decide',
+        id: 'how-to-decide',
+        paragraphs: [
+          'The simplest approach: use the category filters on our <a href="/models/">models page</a> — Brazilian Escorts, Russian Escorts, Bisexual Escorts — to narrow the roster to the style you\'re after, then read individual profiles for services, rates and availability before you book.',
+          'Still not sure? Message our team directly with what kind of evening you have in mind, and we\'ll point you toward the companion who actually fits it — Brazilian, Slavic, or anyone else on our <a href="/vip-models/">full roster</a>.',
+        ],
+      },
+    ],
+  },
+
+  {
     slug: 'escort-agency-vs-dating-apps-why-paradise-models-is-the-safer-choice',
     title: 'Escort Agency vs. Dating Apps: Why Paradise Models Is the Safer Choice',
     excerpt: 'Dating apps and sugar dating sites promise an easy meet, but fake profiles, catfishing and no-shows are the norm. Here\'s why an established escort agency like Paradise Models is the safer, more reliable alternative.',
-    date: '2026-12-01',
+    date: '2026-12-03',
     image: 'escort-agency-vs-dating-apps-why-paradise-models-is-the-safer-choice.webp',
     published: true,
     intro: [
