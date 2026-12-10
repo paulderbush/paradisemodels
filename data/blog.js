@@ -1201,6 +1201,108 @@ const BLOG_POSTS = [
   },
 
   {
+    slug: 'french-riviera-escorts-monaco-cannes-and-nice',
+    title: 'French Riviera Escorts: Monaco, Cannes and Nice',
+    excerpt: 'Looking for an escort on the French Riviera? Here\'s what to know about booking in Monaco, Cannes and Nice, and how our companions move easily between all three.',
+    date: '2026-11-28',
+    image: 'french-riviera-escorts-monaco-cannes-and-nice.webp',
+    published: true,
+    intro: [
+      "The French Riviera is one of the easiest places in Europe to arrange an evening with a companion, mostly because the whole coastline is built around exactly this kind of visitor. Five-star hotels, private beach clubs and a harbour full of yachts from Monaco down to Nice mean a well-dressed couple at dinner never looks out of place — it's simply what the Riviera looks like most evenings.",
+      'If you\'re planning a trip along the coast, here\'s a practical look at booking one of our <a href="/models/">Riviera escorts</a> in Monaco, Cannes or Nice, and how the three cities work together on a single trip.',
+    ],
+    sections: [
+      {
+        heading: 'Monaco: The Easiest Base for a Riviera Trip',
+        id: 'monaco-the-easiest-base-for-a-riviera-trip',
+        paragraphs: [
+          'Monaco is where most of our Riviera bookings start, and it\'s easy to see why. Two of our publicly listed companions, <a href="/models/anna/"><strong>Anna</strong></a> and <a href="/models/savannah/"><strong>Savannah</strong></a>, are based here year-round, so a Monaco booking rarely means waiting on someone to fly in.',
+          "The principality is small enough to cover entirely on foot, which makes planning simple: dinner near the Casino Square, a walk along the harbour, and a nightcap at a hotel bar, all within a few minutes of each other. It's also the natural jumping-off point for a longer trip that takes in Cannes or Nice the same week.",
+        ],
+      },
+      {
+        heading: 'Cannes: More Than Just Festival Season',
+        id: 'cannes-more-than-just-festival-season',
+        paragraphs: [
+          "Most people only think of Cannes during the film festival in May, but the city works just as well for a booking any other month. The Croisette's hotels and restaurants run year-round, and outside festival season you'll find the same five-star standard with none of the crowds or inflated prices.",
+          "A companion based in Monaco can usually join you in Cannes with a short transfer and a little advance notice — worth mentioning to our team when you first get in touch, so there's time to arrange it properly.",
+        ],
+      },
+      {
+        heading: 'Nice: A Relaxed Alternative With Its Own Character',
+        id: 'nice-a-relaxed-alternative-with-its-own-character',
+        paragraphs: [
+          "Nice has a slightly different feel to Monaco or Cannes — less formal, more lived-in, with Old Nice's restaurants and the long sweep of the Promenade des Anglais giving an evening there a more relaxed pace. It's also the Riviera's main transport hub, with Nice Côte d'Azur Airport putting both Monaco and Cannes within easy reach.",
+          "That makes Nice a sensible choice if you're arriving by air and want to start the evening close to where you've landed, before deciding whether the rest of the trip heads toward Monaco or Cannes.",
+        ],
+      },
+      {
+        heading: 'How Booking Actually Works',
+        id: 'how-booking-actually-works',
+        paragraphs: [
+          'Booking on the Riviera works exactly the way it does in London. Browse our <a href="/models/">full roster</a> and look for companions based in Monaco, or get in touch directly with your dates and which of the three cities you\'ll be in — our team will confirm who\'s available and handle transfers between cities if your trip covers more than one.',
+          'If you\'d prefer a more exclusive introduction, our <a href="/vip-models/">VIP catalog</a> also covers the Riviera, and our full guide to <a href="/blog/vip-escorts-on-the-french-riviera-monaco-cannes-nice/">VIP escorts on the French Riviera</a> goes into more detail on that side of the roster.',
+        ],
+      },
+    ],
+  },
+
+  {
+    slug: 'where-to-find-the-best-vip-escorts-this-december-courchevel',
+    title: 'Where to Find the Best VIP Escorts This December? Courchevel.',
+    excerpt: 'Looking for the best VIP escorts this December? Courchevel 1850 — with its Michelin-starred chalets, Palace hotels and Christmas-to-New Year season — is our answer, and one of France\'s most exclusive bookings.',
+    date: '2026-12-07',
+    image: 'where-to-find-the-best-vip-escorts-this-december-courchevel.webp',
+    published: true,
+    intro: [
+      "Every December, the same question starts arriving in our inbox: where is the best place to meet a VIP escort this month? For the second half of December specifically, our answer is almost always the same — Courchevel 1850, the single most exclusive address in the French Alps, and one of the only places on earth where a Michelin three-star sits inside a private chalet at 1,850 metres.",
+      'Here\'s why the French Riviera\'s winter counterpart has become one of our most requested bookings of the year, and how to arrange a companion from our <a href="/models/">Paris and Monaco roster</a> to join you there.',
+    ],
+    sections: [
+      {
+        heading: 'Why December Specifically Means Courchevel',
+        id: 'why-december-specifically-means-courchevel',
+        paragraphs: [
+          "The French Christmas and New Year fortnight, roughly 19 December through early January, is Courchevel's single busiest and most exclusive stretch of the entire season. The largest chalets and the best tables for the 24th and the 31st are typically reserved six to twelve months in advance, and New Year's week itself regularly outprices even Christmas week for the same property.",
+          "That concentration of planning, and of clients who book a year ahead simply to be there, is exactly why December is when we see the sharpest spike in requests for a companion in Courchevel specifically — arriving for a single long weekend, or for the entire fortnight.",
+        ],
+      },
+      {
+        heading: 'A Roster That Follows the Season, Not the Other Way Around',
+        id: 'a-roster-that-follows-the-season-not-the-other-way-around',
+        paragraphs: [
+          'Courchevel doesn\'t have a resident companion roster the way London or Paris does — nobody does, it\'s a ski resort. What it has instead is extraordinary access from our <a href="/models/">Paris</a> and <a href="/blog/vip-escorts-on-the-french-riviera-monaco-cannes-nice/">Monaco</a> rosters, both a short flight or transfer from the valley, with companions who travel up for the season exactly the way our Riviera companions move between Monaco, Cannes and Nice.',
+          "For clients who'd rather arrange this with extra privacy from the outset, our <a href=\"/vip-models/\">VIP catalog</a> is usually the fastest route — tell the team your dates and which chalet or hotel you're staying at, and availability is confirmed directly.",
+        ],
+      },
+      {
+        heading: 'Michelin Stars at 1,850 Metres',
+        id: 'michelin-stars-at-1850-metres',
+        paragraphs: [
+          "Few ski resorts anywhere can match Courchevel's altitude for fine dining. Le 1947, Yannick Alléno's restaurant inside Cheval Blanc, holds the resort's only three Michelin stars and seats only a handful of tables a night — reservations for the Christmas fortnight are, unsurprisingly, among the hardest in France to secure. Two-star rooms are no less serious: Le Sarkara at Le K2 Palace, Baumanière 1850, and Slalom 1850 (the newly renamed Le Strato, under chef Thomas Prod'homme) all hold two stars in the current guide.",
+          "The hotels themselves are part of the draw. Courchevel 1850 is one of only a handful of resorts anywhere with multiple Palace-rated properties — Cheval Blanc, Les Airelles, Fouquet's, L'Apogée and Le K2 Palace all currently hold France's top hotel distinction. Les Airelles reopens for the season on 4 December with 44 rooms and suites and six restaurants of its own, timed precisely for the fortnight that matters most.",
+        ],
+      },
+      {
+        heading: 'Discretion Comes Built Into the Altitude',
+        id: 'discretion-comes-built-into-the-altitude',
+        paragraphs: [
+          "A private chalet with its own staff, chef and ski room is, by design, one of the most discreet settings we ever arrange a booking around — there's no hotel lobby to cross, no other guests to consider, simply a private address reachable by transfer or helicopter from Geneva or Chambéry.",
+          "For evenings out, Les Caves 1850 draws an international DJ crowd for clients who want the resort's nightlife rather than an evening in, while the Front de Neige fireworks at midnight on the 31st remain the one moment all of Courchevel steps outside at once.",
+        ],
+      },
+      {
+        heading: "So, Where to Find the Best VIP Escorts This December?",
+        id: 'so-where-to-find-the-best-vip-escorts-this-december',
+        paragraphs: [
+          "If your December plans include the Alps, Courchevel 1850 is genuinely the answer — a resort with Michelin three-star dining, five Palace hotels and a Christmas-to-New Year season built almost entirely around exactly the kind of discretion and five-star standard our clients already expect elsewhere.",
+          'Planning a trip to the mountains this December? <a href="/models/">Browse our Paris and Monaco roster</a> or go straight to our <a href="/vip-models/">VIP catalog</a>, and let our team arrange a companion to meet you in Courchevel — chalet, hotel or Front de Neige fireworks included.',
+        ],
+      },
+    ],
+  },
+
+  {
     slug: 'is-miami-the-best-city-for-vip-escort-meets',
     title: 'Is Miami the Best City for VIP Escort Meets?',
     excerpt: 'Is Miami the best city in the US for a VIP escort meet? Discover why our Miami escorts, Michelin-starred dining, Brickell skyline and Art Basel energy make every booking unforgettable.',
