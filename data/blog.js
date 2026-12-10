@@ -1201,6 +1201,53 @@ const BLOG_POSTS = [
   },
 
   {
+    slug: 'french-riviera-escorts-monaco-cannes-and-nice',
+    title: 'French Riviera Escorts: Monaco, Cannes and Nice',
+    excerpt: 'Looking for an escort on the French Riviera? Here\'s what to know about booking in Monaco, Cannes and Nice, and how our companions move easily between all three.',
+    date: '2026-11-28',
+    image: 'french-riviera-escorts-monaco-cannes-and-nice.webp',
+    published: true,
+    intro: [
+      "The French Riviera is one of the easiest places in Europe to arrange an evening with a companion, mostly because the whole coastline is built around exactly this kind of visitor. Five-star hotels, private beach clubs and a harbour full of yachts from Monaco down to Nice mean a well-dressed couple at dinner never looks out of place — it's simply what the Riviera looks like most evenings.",
+      'If you\'re planning a trip along the coast, here\'s a practical look at booking one of our <a href="/models/">Riviera escorts</a> in Monaco, Cannes or Nice, and how the three cities work together on a single trip.',
+    ],
+    sections: [
+      {
+        heading: 'Monaco: The Easiest Base for a Riviera Trip',
+        id: 'monaco-the-easiest-base-for-a-riviera-trip',
+        paragraphs: [
+          'Monaco is where most of our Riviera bookings start, and it\'s easy to see why. Two of our publicly listed companions, <a href="/models/anna/"><strong>Anna</strong></a> and <a href="/models/savannah/"><strong>Savannah</strong></a>, are based here year-round, so a Monaco booking rarely means waiting on someone to fly in.',
+          "The principality is small enough to cover entirely on foot, which makes planning simple: dinner near the Casino Square, a walk along the harbour, and a nightcap at a hotel bar, all within a few minutes of each other. It's also the natural jumping-off point for a longer trip that takes in Cannes or Nice the same week.",
+        ],
+      },
+      {
+        heading: 'Cannes: More Than Just Festival Season',
+        id: 'cannes-more-than-just-festival-season',
+        paragraphs: [
+          "Most people only think of Cannes during the film festival in May, but the city works just as well for a booking any other month. The Croisette's hotels and restaurants run year-round, and outside festival season you'll find the same five-star standard with none of the crowds or inflated prices.",
+          "A companion based in Monaco can usually join you in Cannes with a short transfer and a little advance notice — worth mentioning to our team when you first get in touch, so there's time to arrange it properly.",
+        ],
+      },
+      {
+        heading: 'Nice: A Relaxed Alternative With Its Own Character',
+        id: 'nice-a-relaxed-alternative-with-its-own-character',
+        paragraphs: [
+          "Nice has a slightly different feel to Monaco or Cannes — less formal, more lived-in, with Old Nice's restaurants and the long sweep of the Promenade des Anglais giving an evening there a more relaxed pace. It's also the Riviera's main transport hub, with Nice Côte d'Azur Airport putting both Monaco and Cannes within easy reach.",
+          "That makes Nice a sensible choice if you're arriving by air and want to start the evening close to where you've landed, before deciding whether the rest of the trip heads toward Monaco or Cannes.",
+        ],
+      },
+      {
+        heading: 'How Booking Actually Works',
+        id: 'how-booking-actually-works',
+        paragraphs: [
+          'Booking on the Riviera works exactly the way it does in London. Browse our <a href="/models/">full roster</a> and look for companions based in Monaco, or get in touch directly with your dates and which of the three cities you\'ll be in — our team will confirm who\'s available and handle transfers between cities if your trip covers more than one.',
+          'If you\'d prefer a more exclusive introduction, our <a href="/vip-models/">VIP catalog</a> also covers the Riviera, and our full guide to <a href="/blog/vip-escorts-on-the-french-riviera-monaco-cannes-nice/">VIP escorts on the French Riviera</a> goes into more detail on that side of the roster.',
+        ],
+      },
+    ],
+  },
+
+  {
     slug: 'where-to-find-the-best-vip-escorts-this-december-courchevel',
     title: 'Where to Find the Best VIP Escorts This December? Courchevel.',
     excerpt: 'Looking for the best VIP escorts this December? Courchevel 1850 — with its Michelin-starred chalets, Palace hotels and Christmas-to-New Year season — is our answer, and one of France\'s most exclusive bookings.',
