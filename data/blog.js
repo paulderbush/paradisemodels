@@ -1251,7 +1251,7 @@ const BLOG_POSTS = [
     slug: 'where-to-find-the-best-vip-escorts-this-december-courchevel',
     title: 'Where to Find the Best VIP Escorts This December? Courchevel.',
     excerpt: 'Looking for the best VIP escorts this December? Courchevel 1850 — with its Michelin-starred chalets, Palace hotels and Christmas-to-New Year season — is our answer, and one of France\'s most exclusive bookings.',
-    date: '2026-12-07',
+    date: '2026-12-01',
     image: 'where-to-find-the-best-vip-escorts-this-december-courchevel.webp',
     published: true,
     intro: [
