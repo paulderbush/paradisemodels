@@ -11216,9 +11216,17 @@ const BEA_DATA = {
   cats: ['All Natural Escorts'],
   svcs: [],
   extraSvcs: [],
-  // No rates given — left empty, see hasRates handling in assets/profile.js.
-  incallRates: [],
-  outcallRates: [],
+  // Client gave "1600 euro/hour" exactly — data/models.js stores every
+  // price in GBP, and the site converts GBP -> visitor currency live
+  // (assets/currency.js, rounding up to the nearest 10) using the
+  // day's actual GBP->EUR rate rather than a fixed approximation, so
+  // this GBP figure was picked to land on exactly €1,600 at today's
+  // live rate (~1 GBP = 1.1976 EUR on 2026-12-12). Re-check this value
+  // if the live rate has since moved and the client wants €1,600 to
+  // keep showing exactly. Only a single 1 Hour rate was given, applied
+  // here to both incall and outcall.
+  incallRates: [{label: '1 Hour', price: 1335}],
+  outcallRates: [{label: '1 Hour', price: 1335}],
   description: [
     "Bea is a 25-year-old Slovakian beauty based in Berlin, standing tall at 178cm with an all-natural look and fluent English. Educated, kind and cheerful, she brings a warm, easygoing energy to every meeting.",
   ],
