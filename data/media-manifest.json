@@ -375,10 +375,6 @@
     "photoCount": 21,
     "videoCount": 0
   },
-  "models/Belagio": {
-    "photoCount": 19,
-    "videoCount": 0
-  },
   "models/Carolyn": {
     "photoCount": 11,
     "videoCount": 0
@@ -871,10 +867,6 @@
     "photoCount": 27,
     "videoCount": 0
   },
-  "models/Bianca": {
-    "photoCount": 11,
-    "videoCount": 0
-  },
   "models/Avrelia": {
     "photoCount": 14,
     "videoCount": 0
@@ -1069,7 +1061,7 @@
   },
   "models/Cameo": {
     "photoCount": 18,
-    "videoCount": 0
+    "videoCount": 1
   },
   "models/Gigi": {
     "photoCount": 20,
@@ -1164,8 +1156,8 @@
     "videoCount": 0
   },
   "models/Elbe": {
-    "photoCount": 19,
-    "videoCount": 0
+    "photoCount": 27,
+    "videoCount": 1
   },
   "models/Rufa": {
     "photoCount": 8,
@@ -1205,7 +1197,7 @@
   },
   "models/Jovita": {
     "photoCount": 15,
-    "videoCount": 0
+    "videoCount": 1
   },
   "models/Daikiri": {
     "photoCount": 13,
@@ -1238,6 +1230,58 @@
   "vip-models/Carolina": {
     "photoCount": 6,
     "videoCount": 2
+  },
+  "models/Kornelia": {
+    "photoCount": 19,
+    "videoCount": 0
+  },
+  "models/Katja": {
+    "photoCount": 10,
+    "videoCount": 0
+  },
+  "models/Lennox": {
+    "photoCount": 6,
+    "videoCount": 0
+  },
+  "models/Simona": {
+    "photoCount": 20,
+    "videoCount": 3
+  },
+  "models/Kiniki": {
+    "photoCount": 11,
+    "videoCount": 1
+  },
+  "models/Betta": {
+    "photoCount": 32,
+    "videoCount": 0
+  },
+  "models/Evelora": {
+    "photoCount": 12,
+    "videoCount": 0
+  },
+  "models/Leonora": {
+    "photoCount": 16,
+    "videoCount": 0
+  },
+  "models/Bafa": {
+    "photoCount": 12,
+    "videoCount": 0
+  },
+  "models/Bazette": {
+    "photoCount": 9,
+    "videoCount": 6
+  },
+  "models/Melita": {
+    "photoCount": 7,
+    "videoCount": 0
+  },
+  "vip-models/Delphine": {
+    "photoCount": 10,
+    "videoCount": 4
+  },
+  "vip-models/Eira": {
+    "photoCount": 5,
+    "videoCount": 0
   },
   "vip-models/Ksenia": {
     "photoCount": 8,

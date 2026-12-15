@@ -10525,9 +10525,9 @@ const BELCONTI_DATA = {
 };
 
 const REN_DATA = {
-  id: 9696, real: true, vip: false, folder: 'models/Ren', slug: 'ren',
+  id: 9696, real: true, vip: true, folder: 'models/Ren', slug: 'ren',
   name: 'Ren', age: 25, height: 175,
-  nationality: 'American', city: 'New York',
+  nationality: 'American', city: 'Los Angeles',
   rateHour: 990,
   color: ['rgba(190,160,140,0.4)', 'rgba(130,95,70,0.7)'],
   initials: 'RE',
@@ -11268,6 +11268,507 @@ const CAROLINA_DATA = {
   reviews: [],
 };
 
+const KORNELIA_DATA = {
+  id: 9673, real: true, vip: false, folder: 'models/Kornelia', slug: 'kornelia',
+  name: 'Kornelia', age: 23, height: 169, weight: 62,
+  nationality: 'Brazilian', station: 'Marylebone', city: 'London',
+  rateHour: 500, extraHourPrice: 300,
+  color: ['rgba(190,150,110,0.4)', 'rgba(130,85,55,0.7)'],
+  initials: 'KO',
+  cats: ['Brazilian Escorts', 'Brunette Escorts', 'Roleplay Escorts', 'Striptease Escorts'],
+  breastSize: '34C', breastType: 'Enhanced', clothingSize: '6-8',
+  eyeColor: 'Brown', hairColor: 'Light brunette', orientation: 'Heterosexual',
+  languages: 'English · Portuguese',
+  // CIF was listed as both included and a priced extra — same dedup as
+  // Thaena: paid extra wins, dropped from the free svcs list. "Fetish
+  // Escorts" and plain "MMF Escorts" had no matching SERVICES entry
+  // (only "Smoking fetish"/"Foot fetish" and "MMF for double price"
+  // exist), so left off rather than guessed.
+  svcs: ['69', 'Body to body massage', 'COB', 'DFK', 'DT', 'Erotic massage', 'Face sitting', 'Fingering', 'GFE', 'Lapdancing', 'Light domination', 'Massage', 'MMF for double price', 'OWO', 'PSE', 'Soft spanking receiving', 'Spanking giving', 'Striptease'],
+  extraSvcs: [
+    {name: 'CIF', price: 50},
+  ],
+  incallRates: [
+    {label: '1 Hour', price: 500},
+    {label: '90 Min', price: 700},
+    {label: '2 Hours', price: 800},
+    {label: '3 Hours', price: 1100},
+    {label: 'Extra Hour', price: 300},
+    {label: 'Overnight', price: 2500},
+  ],
+  outcallRates: [
+    {label: '1 Hour', price: 500},
+    {label: '90 Min', price: 750},
+    {label: '2 Hours', price: 800},
+    {label: '3 Hours', price: 1100},
+    {label: 'Extra Hour', price: 300},
+    {label: 'Overnight', price: 2500},
+  ],
+  description: [
+    "Kornelia is a vibrant 23-year-old Brazilian beauty based in Marylebone, standing 169cm tall with a naturally curvy 62kg figure, warm brown eyes and light brunette hair.",
+    "Her enhanced 34C curves add a touch of glamour to her petite, well-proportioned frame. Open and heterosexual, she carries an easygoing, playful energy that makes every meeting feel effortless and genuine.",
+    "Fluent in Portuguese and English, Kornelia connects easily with an international clientele, bringing authentic Brazilian warmth and confidence to every booking.",
+  ],
+  reviews: [],
+};
+
+const KATJA_DATA = {
+  id: 9672, real: true, vip: false, folder: 'models/Katja', slug: 'katja',
+  name: 'Katja', city: 'New York',
+  // No age/height/weight/nationality given — left off rather than
+  // guessed. Categories "Russian Escorts"/"Mature Escorts" were given
+  // as-is despite that, so flagging the mismatch here for the team.
+  color: ['rgba(170,150,190,0.4)', 'rgba(100,80,130,0.7)'],
+  initials: 'KA',
+  cats: ['Russian Escorts', 'Mature Escorts'],
+  // Dedupe: "uniform secretary" and "uniform french maid" both map to
+  // the single canonical "Uniforms" service.
+  svcs: ['69', 'Bi DUO', 'COB', 'DFK', 'Dirty talk', 'DUO', 'Face sitting', 'FK', 'Foot fetish', 'GFE', 'Lapdancing', 'Light domination', 'OWO', 'Party girl', 'PSE', 'Rimming receiving', 'Roleplay', 'Sensual massage', 'Soft spanking receiving', 'Spanking giving', 'Striptease', 'Uniforms'],
+  // Client quoted every rate in USD — data/models.js stores every
+  // price in GBP, converted live to the visitor's currency
+  // (assets/currency.js, rounding up to the nearest 10), so each GBP
+  // figure here (and on extraSvcs below) was picked to land on the
+  // exact target USD figure at today's live rate (~1 GBP = 1.286 USD
+  // on 2026-12-15), with a rounding margin either side. Re-check if
+  // the live rate has moved and the client wants these exact again.
+  extraSvcs: [
+    {name: 'CIF', price: 74},
+    {name: 'CIM', price: 74},
+    {name: 'Swallow', price: 113},
+    {name: 'A-Level', price: 152},
+    {name: 'DP', price: 74},
+    {name: 'Bi DUO', price: 152},
+    {name: 'Couples', price: 152},
+  ],
+  incallRates: [
+    {label: '1 Hour', price: 618},
+    {label: '90 Min', price: 852},
+    {label: '2 Hours', price: 1085},
+    {label: '3 Hours', price: 1551},
+    {label: 'Extra Hour', price: 463},
+    {label: 'Dinner', price: 1163},
+    {label: 'Overnight (9 hrs)', price: 3107},
+  ],
+  outcallRates: [
+    {label: '1 Hour', price: 618},
+    {label: '90 Min', price: 852},
+    {label: '2 Hours', price: 1085},
+    {label: '3 Hours', price: 1551},
+    {label: 'Extra Hour', price: 463},
+    {label: 'Dinner', price: 1163},
+    {label: 'Overnight (9 hrs)', price: 3107},
+  ],
+  description: [
+    "Katja is based in New York and available to travel across the USA for bookings.",
+  ],
+  reviews: [],
+};
+
+const LENNOX_DATA = {
+  id: 9671, real: true, vip: false, folder: 'models/Lennox', slug: 'lennox',
+  name: 'Lennox', age: 23, height: 170, weight: 62,
+  nationality: 'Brazilian', station: 'North Kensington', city: 'London',
+  rateHour: 750, extraHourPrice: 500,
+  color: ['rgba(150,170,190,0.4)', 'rgba(80,100,130,0.7)'],
+  initials: 'LE',
+  cats: ['All Natural Escorts', 'Brazilian Escorts', 'Brunette Escorts', 'Recommended Escorts', 'Striptease Escorts'],
+  breastSize: '32B', breastType: 'Natural', clothingSize: '8',
+  eyeColor: 'Black', hairColor: 'Brunette', orientation: 'Heterosexual',
+  languages: 'English · Portuguese',
+  svcs: ['69', 'DFK', 'DP', 'Erotic massage', 'Face sitting', 'FK', 'Foot fetish', 'GFE', "Lady's services", 'Light domination', 'Massage', 'OWC', 'Prostate massage', 'PSE', 'Soft spanking receiving', 'Strap-on', 'Striptease'],
+  extraSvcs: [
+    {name: 'A-Level', price: 150},
+  ],
+  // Outcall only — no incall rates given.
+  outcallRates: [
+    {label: '1 Hour', price: 750},
+    {label: '90 Min', price: 1000},
+    {label: '2 Hours', price: 1250},
+    {label: '3 Hours', price: 1750},
+    {label: 'Extra Hour', price: 500},
+    {label: 'Overnight', price: 4000},
+  ],
+  description: [
+    "Lennox is a 23-year-old Brazilian beauty based in North Kensington, standing 170cm tall with a naturally toned 62kg figure, striking black eyes and brunette hair.",
+    "Completely natural, with no tattoos or piercings and a non-smoker, Lennox carries herself with a polished, confident warmth. Fluent in Portuguese and English, she connects easily with an international clientele, outcall bookings only.",
+  ],
+  reviews: [],
+};
+
+const SIMONA_DATA = {
+  id: 9670, real: true, vip: false, folder: 'models/Simona', slug: 'simona',
+  name: 'Simona', age: 25, height: 171, weight: 55,
+  nationality: 'Russian', station: 'Mayfair', city: 'London',
+  rateHour: 750, extraHourPrice: 500,
+  color: ['rgba(190,170,160,0.4)', 'rgba(130,100,85,0.7)'],
+  initials: 'SI',
+  cats: ['All Natural Escorts', 'Brunette Escorts', 'Busty Escorts', 'Curvy Escorts', 'Party Girl Escorts', 'Recommended Escorts', 'Russian Escorts'],
+  breastSize: '36D', breastType: 'Natural', clothingSize: '6',
+  eyeColor: 'Brown', hairColor: 'Brunette', orientation: 'Heterosexual',
+  languages: 'English · Russian',
+  // "Incall Escorts" was given but isn't a real service — dropped.
+  svcs: ['69', 'Bi DUO', 'DFK', 'Dinner Dates', 'Dirty talk', 'Face sitting', 'FK', 'GFE', 'OWC', 'OWO', 'Party girl'],
+  incallRates: [
+    {label: '1 Hour', price: 750},
+    {label: '90 Min', price: 1000},
+    {label: '2 Hours', price: 1250},
+    {label: '3 Hours', price: 1750},
+    {label: 'Extra Hour', price: 500},
+    {label: 'Overnight', price: 3500},
+  ],
+  outcallRates: [
+    {label: '1 Hour', price: 750},
+    {label: '90 Min', price: 1000},
+    {label: '2 Hours', price: 1250},
+    {label: '3 Hours', price: 1750},
+    {label: 'Extra Hour', price: 500},
+    {label: 'Overnight', price: 3500},
+  ],
+  description: [
+    "Simona is a 25-year-old Russian beauty based in Mayfair, standing 171cm tall with a naturally curvy 55kg figure, warm brown eyes and brunette hair.",
+    "She has a small tattoo and a navel piercing, doesn't smoke, and carries a confident, playful energy. Fluent in Russian and English, Simona brings genuine warmth and polish to every booking.",
+  ],
+  reviews: [],
+};
+
+const KINIKI_DATA = {
+  id: 9669, real: true, vip: false, folder: 'models/Kiniki', slug: 'kiniki',
+  name: 'Kiniki', age: 30, height: 165, weight: 52,
+  nationality: 'Brazilian', station: 'South Kensington', city: 'London',
+  rateHour: 600, extraHourPrice: 300,
+  color: ['rgba(190,150,110,0.4)', 'rgba(130,85,55,0.7)'],
+  initials: 'KI',
+  cats: ['Brazilian Escorts', 'Brunette Escorts', 'Couples Escorts', 'Party Girl Escorts', 'Roleplay Escorts', 'Striptease Escorts'],
+  breastSize: '34D', breastType: 'Natural', clothingSize: '8',
+  eyeColor: 'Brown', hairColor: 'Brunette', orientation: 'Bisexual',
+  languages: 'English · Portuguese',
+  svcs: ['69', 'Bi DUO', 'Body to body massage', 'COB', 'DFK', 'Dirty talk', 'DT', 'Erotic massage', 'Face sitting', 'Fingering', 'FK', 'Foot fetish', 'GFE', 'Lapdancing', 'Light domination', 'Massage', 'OWC', 'OWO', 'Party girl', 'Prostate massage', 'Soft spanking receiving', 'Spanking giving', 'Striptease', 'WS giving'],
+  // Outcall only — no incall rates given.
+  outcallRates: [
+    {label: '1 Hour', price: 600},
+    {label: '90 Min', price: 800},
+    {label: '2 Hours', price: 900},
+    {label: '3 Hours', price: 1100},
+    {label: 'Extra Hour', price: 300},
+    {label: 'Overnight', price: 3000},
+  ],
+  description: [
+    "Kiniki is a 30-year-old Brazilian beauty based in South Kensington, standing 165cm tall with a naturally curvy 52kg figure, warm brown eyes and brunette hair.",
+    "She has a small tattoo, doesn't smoke, and is open-minded and bisexual, bringing a relaxed, confident energy to every meeting. Fluent in Portuguese and English, outcall bookings only.",
+  ],
+  reviews: [],
+};
+
+const BETTA_DATA = {
+  id: 9668, real: true, vip: false, folder: 'models/Betta', slug: 'betta',
+  name: 'Betta', age: 24, height: 167, weight: 56,
+  nationality: 'Colombian', station: "Earl's Court", city: 'London',
+  rateHour: 750, extraHourPrice: 500,
+  color: ['rgba(190,160,120,0.4)', 'rgba(130,95,60,0.7)'],
+  initials: 'BT',
+  cats: ['Bisexual Escorts', 'Brunette Escorts', 'Busty Escorts', 'Couples Escorts', 'Curvy Escorts', 'Mature Escorts', 'Party Girl Escorts', 'Recommended Escorts'],
+  breastSize: '36C', breastType: 'Natural', clothingSize: '8',
+  eyeColor: 'Brown', hairColor: 'Brunette', orientation: 'Bisexual',
+  languages: 'English · Spanish',
+  svcs: ['69', 'COB', 'DFK', 'Erotic massage', 'Face sitting', 'FK', 'Foot fetish', 'GFE', 'Lapdancing', 'Light domination', 'Massage', 'MMF for double price', 'PSE', 'Party girl', 'Rimming receiving', 'Soft spanking receiving', 'Spanking giving', 'Striptease'],
+  extraSvcs: [
+    {name: 'Bi DUO', price: 100},
+    {name: 'CIF', price: 50},
+    {name: 'Couples', price: 150},
+    {name: 'DT', price: 100},
+  ],
+  // Outcall only — no incall rates given.
+  outcallRates: [
+    {label: '1 Hour', price: 750},
+    {label: '90 Min', price: 1000},
+    {label: '2 Hours', price: 1250},
+    {label: '3 Hours', price: 1750},
+    {label: 'Extra Hour', price: 500},
+    {label: 'Overnight', price: 3000},
+  ],
+  description: [
+    "Betta is a 24-year-old Colombian beauty based in Earl's Court, standing 167cm tall with a naturally curvy 56kg figure, warm brown eyes and brunette hair.",
+    "She smokes and has a tattoo, and carries a confident, open-minded energy as a bisexual companion. Fluent in Spanish and English, outcall bookings only.",
+  ],
+  reviews: [],
+};
+
+const EVELORA_DATA = {
+  id: 9667, real: true, vip: false, folder: 'models/Evelora', slug: 'evelora',
+  name: 'Evelora', age: 24, height: 175, weight: 60,
+  nationality: 'Russian', station: 'South Kensington', city: 'London',
+  rateHour: 500, extraHourPrice: 350,
+  color: ['rgba(170,190,220,0.4)', 'rgba(100,130,170,0.7)'],
+  initials: 'EV',
+  cats: ['Busty Escorts', 'Party Girl Escorts', 'Roleplay Escorts', 'Russian Escorts', 'Striptease Escorts', 'Ukrainian Escorts'],
+  breastSize: '36D', breastType: 'Natural', clothingSize: '8',
+  eyeColor: 'Blue', hairColor: 'Blonde', orientation: 'Heterosexual',
+  languages: 'English · Russian',
+  svcs: ['69', 'Body to body massage', 'CIF', 'CIM', 'COB', 'DFK', 'Dirty talk', 'Face sitting', 'FK', 'Foot fetish', 'GFE', 'Lapdancing', 'Light domination', 'Massage', 'OWC', 'OWO', 'Rimming receiving', 'Striptease'],
+  incallRates: [
+    {label: '1 Hour', price: 500},
+    {label: '90 Min', price: 700},
+    {label: '2 Hours', price: 850},
+    {label: '3 Hours', price: 1200},
+    {label: 'Extra Hour', price: 350},
+    {label: 'Overnight', price: 3000},
+  ],
+  outcallRates: [
+    {label: '1 Hour', price: 550},
+    {label: '90 Min', price: 750},
+    {label: '2 Hours', price: 900},
+    {label: '3 Hours', price: 1250},
+    {label: 'Extra Hour', price: 350},
+    {label: 'Overnight', price: 3000},
+  ],
+  description: [
+    "Evelora is a 24-year-old Russian beauty based in South Kensington, standing 175cm tall with a naturally curvy 60kg figure, striking blue eyes and blonde hair.",
+    "She has a small tattoo, doesn't smoke, and carries a confident, elegant warmth. Fluent in Russian and English, Evelora brings genuine charm to every booking.",
+  ],
+  reviews: [],
+};
+
+const LEONORA_DATA = {
+  id: 9666, real: true, vip: false, folder: 'models/Leonora', slug: 'leonora',
+  name: 'Leonora', age: 28, height: 166, weight: 54,
+  nationality: 'Brazilian', station: 'Knightsbridge', city: 'London',
+  rateHour: 750, extraHourPrice: 500,
+  color: ['rgba(210,150,140,0.4)', 'rgba(150,80,65,0.7)'],
+  initials: 'LO',
+  cats: ['Brazilian Escorts', 'Brunette Escorts', 'Busty Escorts', 'Couples Escorts', 'Party Girl Escorts', 'Striptease Escorts'],
+  breastSize: '34C', breastType: 'Enhanced', clothingSize: '6',
+  eyeColor: 'Green', hairColor: 'Redhead', orientation: 'Heterosexual',
+  languages: 'English · Portuguese',
+  // CIF and DT were each listed as both included and a priced extra —
+  // same dedup as Thaena: paid extra wins, dropped from the free list.
+  svcs: ['69', 'Body to body massage', 'COB', 'DFK', 'Dirty talk', 'Erotic massage', 'Face sitting', 'Fingering', 'FK', 'Foot fetish', 'GFE', 'Lapdancing', 'Light domination', 'Massage', 'OWC', 'OWO', 'Party girl', 'PSE', 'Soft spanking receiving', 'Spanking giving', 'Striptease'],
+  extraSvcs: [
+    {name: 'CIF', price: 100},
+    {name: 'DT', price: 50},
+    {name: 'Prostate massage', price: 50},
+  ],
+  incallRates: [
+    {label: '1 Hour', price: 750},
+    {label: '90 Min', price: 1000},
+    {label: '2 Hours', price: 1250},
+    {label: '3 Hours', price: 1750},
+    {label: 'Extra Hour', price: 500},
+    {label: 'Overnight', price: 3000},
+  ],
+  outcallRates: [
+    {label: '1 Hour', price: 750},
+    {label: '90 Min', price: 1000},
+    {label: '2 Hours', price: 1250},
+    {label: '3 Hours', price: 1750},
+    {label: 'Extra Hour', price: 500},
+    {label: 'Overnight', price: 3000},
+  ],
+  description: [
+    "Leonora is a 28-year-old Brazilian beauty based in Knightsbridge, standing 166cm tall with a naturally toned 54kg figure, striking green eyes and red hair.",
+    "Her enhanced 34C curves add a touch of glamour to her petite frame. She has a small tattoo and a piercing, doesn't smoke, and carries a confident, playful warmth. Fluent in Portuguese and English.",
+  ],
+  reviews: [],
+};
+
+const BAFA_DATA = {
+  id: 9665, real: true, vip: false, folder: 'models/Bafa', slug: 'bafa',
+  name: 'Bafa', age: 24, height: 176, weight: 58,
+  nationality: 'Brazilian', station: 'South Kensington', city: 'London',
+  rateHour: 750, extraHourPrice: 500,
+  color: ['rgba(190,150,170,0.4)', 'rgba(130,80,110,0.7)'],
+  initials: 'BF',
+  cats: ['Brunette Escorts', 'Couples Escorts', 'Curvy Escorts', 'Striptease Escorts'],
+  breastSize: '32C', breastType: 'Enhanced', clothingSize: '6',
+  eyeColor: 'Black', hairColor: 'Brunette', orientation: 'Bisexual',
+  languages: 'English · Portuguese',
+  // A-Level, Bi DUO and Couples were each listed as both included and
+  // a priced extra — same dedup as Thaena: paid extra wins, dropped
+  // from the free list.
+  svcs: ['69', 'COB', 'DFK', 'DT', 'Face sitting', 'FK', 'GFE', 'Lapdancing', 'Light domination', 'Massage', 'OWO', 'Party girl', 'PSE', 'Rimming receiving', 'Soft spanking receiving', 'Spanking giving', 'Striptease', 'Toys', 'Uniforms'],
+  extraSvcs: [
+    {name: 'A-Level', price: 100},
+    {name: 'Bi DUO', price: 100},
+    {name: 'Couples', price: 100},
+  ],
+  incallRates: [
+    {label: '1 Hour', price: 750},
+    {label: '90 Min', price: 1000},
+    {label: '2 Hours', price: 1250},
+    {label: '3 Hours', price: 1750},
+    {label: 'Extra Hour', price: 500},
+    {label: 'Overnight', price: 3500},
+  ],
+  outcallRates: [
+    {label: '1 Hour', price: 750},
+    {label: '90 Min', price: 1000},
+    {label: '2 Hours', price: 1250},
+    {label: '3 Hours', price: 1750},
+    {label: 'Extra Hour', price: 500},
+    {label: 'Overnight', price: 3500},
+  ],
+  description: [
+    "Bafa is a 24-year-old Brazilian beauty based in South Kensington, standing 176cm tall with a naturally toned 58kg figure, dark eyes and brunette hair.",
+    "Her enhanced 32C curves complement her slim, athletic frame. She has a tattoo, doesn't smoke, and is open-minded and bisexual, bringing a confident energy to every booking. Fluent in Portuguese and English.",
+  ],
+  reviews: [],
+};
+
+const BAZETTE_DATA = {
+  id: 9664, real: true, vip: false, folder: 'models/Bazette', slug: 'bazette',
+  name: 'Bazette', age: 20, height: 160, weight: 50,
+  nationality: 'Brazilian', station: 'South Kensington', city: 'London',
+  rateHour: 600, extraHourPrice: 400,
+  color: ['rgba(210,170,180,0.4)', 'rgba(150,90,100,0.7)'],
+  initials: 'BZ',
+  cats: ['Bisexual Escorts', 'Brazilian Escorts', 'Brunette Escorts', 'Couples Escorts', 'Party Girl Escorts', 'Roleplay Escorts', 'Striptease Escorts'],
+  breastSize: '34B', breastType: 'Natural', clothingSize: '6-8',
+  eyeColor: 'Brown', hairColor: 'Brunette', orientation: 'Bisexual',
+  languages: 'English · Portuguese',
+  // CIF, CIM, Couples, WS giving and WS receiving were each listed as
+  // both included and a priced extra — same dedup as Thaena: paid
+  // extra wins, dropped from the free list.
+  svcs: ['69', 'Bi DUO', 'COB', 'DFK', 'Face sitting', 'Foot fetish', 'GFE', 'Lapdancing', 'Light domination', 'Massage', 'OWC', 'OWO', 'Party girl', 'Rimming giving', 'Soft spanking receiving', 'Spanking giving', 'Striptease', 'Tie and Tease'],
+  extraSvcs: [
+    {name: 'Bi DUO', price: 50},
+    {name: 'CIF', price: 50},
+    {name: 'CIM', price: 70},
+    {name: 'Couples', price: 100},
+    {name: 'WS giving', price: 40},
+    {name: 'WS receiving', price: 70},
+  ],
+  incallRates: [
+    {label: '1 Hour', price: 600},
+    {label: '90 Min', price: 800},
+    {label: '2 Hours', price: 1000},
+    {label: '3 Hours', price: 1400},
+    {label: 'Extra Hour', price: 400},
+    {label: 'Overnight', price: 3500},
+  ],
+  outcallRates: [
+    {label: '1 Hour', price: 650},
+    {label: '90 Min', price: 800},
+    {label: '2 Hours', price: 1050},
+    {label: '3 Hours', price: 1450},
+    {label: 'Extra Hour', price: 400},
+    {label: 'Overnight', price: 3500},
+  ],
+  description: [
+    "Bazette is a 20-year-old Brazilian beauty based in South Kensington, standing 160cm tall with a naturally petite 50kg figure, warm brown eyes and brunette hair.",
+    "She has a tattoo, doesn't smoke, and is open-minded and bisexual, bringing a playful, youthful energy to every meeting. Fluent in Portuguese and English.",
+  ],
+  reviews: [],
+};
+
+const MELITA_DATA = {
+  id: 9663, real: true, vip: false, folder: 'models/Melita', slug: 'melita',
+  name: 'Melita', age: 30, height: 174, weight: 57,
+  nationality: 'Brazilian', station: "Earl's Court", city: 'London',
+  rateHour: 700, extraHourPrice: 500,
+  color: ['rgba(190,150,110,0.4)', 'rgba(130,85,55,0.7)'],
+  initials: 'ME',
+  cats: ['All Natural Escorts', 'Bisexual Escorts', 'Brazilian Escorts', 'Brunette Escorts', 'Couples Escorts', 'Mature Escorts', 'Party Girl Escorts', 'Recommended Escorts'],
+  breastSize: '32B', breastType: 'Natural', clothingSize: '8',
+  eyeColor: 'Brown', hairColor: 'Brunette', orientation: 'Bisexual',
+  languages: 'English · Portuguese · Spanish',
+  svcs: ['69', 'Body to body massage', 'COB', 'DFK', 'DT', 'DUO', 'Erotic massage', 'Face sitting', 'Fingering', 'Fisting giving', 'FK', 'Foot fetish', 'GFE', 'Group for extra price', 'Light domination', 'Massage', 'MMF for double price', 'OWC', 'OWO', 'Party girl', 'PSE', 'Rimming receiving', 'Roleplay', 'Soft spanking receiving', 'Spanking giving', 'Tie and Tease', 'Toys'],
+  extraSvcs: [
+    {name: 'A-Level', price: 150},
+    {name: 'Bi DUO', price: 200},
+    {name: 'CIF', price: 100},
+    {name: 'CIM (includes OWO)', price: 100},
+    {name: 'Couples', price: 150},
+    {name: 'Filming without mask', price: 200},
+    {name: 'Filming with mask', price: 100},
+    {name: 'Fisting receiving', price: 100},
+    {name: 'Squirting', price: 50},
+    {name: 'Strap-on', price: 200},
+    {name: 'Swallow (includes CIM & OWO)', price: 100},
+    {name: 'WS giving', price: 50},
+    {name: 'WS receiving', price: 100},
+  ],
+  incallRates: [
+    {label: '1 Hour', price: 700},
+    {label: '90 Min', price: 950},
+    {label: '2 Hours', price: 1200},
+    {label: '3 Hours', price: 1700},
+    {label: 'Extra Hour', price: 500},
+    {label: 'Overnight', price: 3500},
+  ],
+  outcallRates: [
+    {label: '1 Hour', price: 750},
+    {label: '90 Min', price: 1000},
+    {label: '2 Hours', price: 1250},
+    {label: '3 Hours', price: 1750},
+    {label: 'Extra Hour', price: 500},
+    {label: 'Overnight', price: 3500},
+  ],
+  description: [
+    "Melita is a 30-year-old Brazilian beauty based in Earl's Court, standing 174cm tall with a naturally toned 57kg figure, warm brown eyes and brunette hair.",
+    "Completely natural, with no tattoos or piercings and a non-smoker, Melita carries a mature, confident warmth as a bisexual companion. Fluent in Portuguese, English and Spanish.",
+  ],
+  reviews: [],
+};
+
+const DELPHINE_DATA = {
+  id: 9662, real: true, vip: true, folder: 'vip-models/Delphine', slug: 'delphine',
+  name: 'Delphine', age: 26, height: 166, weight: 52,
+  nationality: 'French/Italian', city: 'Dubai',
+  breastSize: '34B', hairColor: 'Black', eyeColor: 'Brown',
+  languages: 'English',
+  color: ['rgba(210,190,170,0.4)', 'rgba(150,120,90,0.7)'],
+  initials: 'DE',
+  cats: [],
+  svcs: [],
+  extraSvcs: [],
+  // Client gave "$1700/hour" exactly — data/models.js stores every
+  // price in GBP, converted live to the visitor's currency
+  // (assets/currency.js, rounding up to the nearest 10), so this GBP
+  // figure was picked to land on exactly $1,700 at today's live rate
+  // (~1 GBP = 1.286 USD on 2026-12-15). Re-check if the live rate has
+  // moved and the client wants $1,700 to keep showing exactly. Only a
+  // single 1 Hour rate was given, applied to both incall and outcall.
+  incallRates: [{label: '1 Hour', price: 1318}],
+  outcallRates: [{label: '1 Hour', price: 1318}],
+  description: [
+    "Delphine is a 26-year-old French/Italian beauty based in Dubai, with a slim, athletic-fit figure. A keen gym-goer and traveler, she brings an active, grounded energy to every meeting.",
+  ],
+  reviews: [],
+};
+
+const EIRA_DATA = {
+  id: 9661, real: true, vip: true, folder: 'vip-models/Eira', slug: 'eira',
+  name: 'Eira', age: 27, height: 170, weight: 60,
+  nationality: 'Mexican', city: 'Los Angeles',
+  breastType: 'Natural', languages: 'English · Spanish',
+  color: ['rgba(220,180,160,0.4)', 'rgba(160,100,75,0.7)'],
+  initials: 'EI',
+  cats: [],
+  svcs: [],
+  extraSvcs: [],
+  // Client quoted every rate in USD — data/models.js stores every
+  // price in GBP, converted live to the visitor's currency, so each
+  // GBP figure here was picked to land on the exact target USD figure
+  // at today's live rate (~1 GBP = 1.286 USD on 2026-12-15). Incall
+  // and outcall differ for 1 Hour and 90 Min per the client's text;
+  // Extra Hour and Overnight are the same figure for both.
+  incallRates: [
+    {label: '1 Hour', price: 774},
+    {label: '90 Min', price: 1163},
+    {label: 'Extra Hour', price: 657},
+    {label: 'Overnight', price: 5051},
+  ],
+  outcallRates: [
+    {label: '1 Hour', price: 929},
+    {label: '90 Min', price: 1629},
+    {label: 'Extra Hour', price: 657},
+    {label: 'Overnight', price: 5051},
+  ],
+  description: [
+    "Eira is a 27-year-old Mexican beauty based in Los Angeles, never theatrical — sweet, charismatic and bubbly, with a sophisticated, educated side (more so than most) and a real gift for massage.",
+  ],
+  reviews: [],
+};
+
 const THAENA_DATA = {
   id: 9689, real: true, vip: false, folder: 'models/Thaena', slug: 'thaena',
   name: 'Thaena', age: 25, height: 178, weight: 65,
@@ -11378,6 +11879,6 @@ const VIP_TEASER_MODELS = [
 // above). _build/build.js embeds it as its own separate script variable,
 // only on the /vip-models/ page, for vipTeaserPool() in assets/vip.js.
 const FAKE_MODELS = [];
-const MODELS = [JULIA_DATA, LUISA_DATA, AIRA_DATA, ANASTASIIA_DATA, SKYLAH_DATA, ELDORA_DATA, LUNA_DATA, AALIYAH_DATA, KENDAL_DATA, ALICIA_DATA, ABBEY_DATA, AVRORA_DATA, PAVANA_DATA, BAYLA_DATA, ADRIANA_DATA, LEYLA_DATA, RUNALDA_DATA, TETIANA_DATA, RAVEN_DATA, MAIAN_DATA, TANIA_DATA, ESTELLE_DATA, ESMERALDA_DATA, NASTYA_DATA, NADINE_DATA, SOUTH_DATA, AMINA_DATA, SELENA_DATA, MAURA_DATA, CELESTE_DATA, GRACE_DATA, KOA_DATA, LIVIA_DATA, EMMA_DATA, HELENA_DATA, EMILIANA_DATA, ZENDAYA_DATA, KAMILA_DATA, KETANA_DATA, ISA_DATA, LEENA_DATA, RACHEL_DATA, SOFIA_DATA, SILLA_DATA, LOLA_DATA, ISABELLA_DATA, GARUDA_DATA, CANTU_DATA, GELATO_DATA, YOSHI_DATA, MEILYN_DATA, TAVRIA_DATA, LUMONA_DATA, EUPHORIA_DATA, ZOMELA_DATA, KARMELITA_DATA, MERCEDES_DATA, SAVANNAH_DATA, CAPA_DATA, COLENIA_DATA, IVY_DATA, CORESSA_DATA, RIONA_DATA, SHAE_DATA, DEBINI_DATA, LAUREN_DATA, KRETA_DATA, CATRINA_DATA, ESMIRA_DATA, NEMUNA_DATA, SAVAGE_DATA, AVA_DATA, PAULA_DATA, TALISTA_DATA, DIAMOND_DATA, APRILINA_DATA, MATRIX_DATA, BELVA_DATA, ANGELIN_DATA, WEIZEL_DATA, MEARA_DATA, ELARA_DATA, TWILIGHT_DATA, SAVANA_DATA, ALDARI_DATA, LINDA_DATA, AGAVA_DATA, MIKAMI_DATA, DARISTE_DATA, MEL_DATA, MERCURY_DATA, BELLORIA_DATA, MAINE_DATA, BECCA_DATA, BELAGIO_DATA, CAROLYN_DATA, EVA_DATA, STELLARIA_DATA, ALISA_DATA, AMANDA_DATA, KITTY_DATA, DOLIKA_DATA, HOLIKA_DATA, LIANNE_DATA, DELIGHT_DATA, EGERIA_DATA, CEPURA_DATA, KELLY_DATA, MAPLE_DATA, TEJANA_DATA, TERESA_DATA, GIDRIA_DATA, VENTANA_DATA, ZARAH_DATA, KIRA_DATA, MOJO_DATA, BOUNTY_DATA, LIKORIS_DATA, MALINA_DATA, COLIEN_DATA, COBRA_DATA, VALESKA_DATA, DYSIS_DATA, ENRIKETA_DATA, SVETLANA_DATA, YUNITA_DATA, TAHLIA_DATA, MANNU_DATA, ZERIVA_DATA, LAVATERRA_DATA, MANZANA_DATA, BAILEY_DATA, PHYLLIS_DATA, GIULIA_DATA, AISHA_DATA, YAROSLAVA_DATA, CHAVELA_DATA, IEVA_DATA, ANNA_DATA, ANGELINA_DATA, BRENDA_DATA, MANORI_DATA, MANTERRA_DATA, MILEVA_DATA, ROSE_DATA, FRANCESCA_DATA, FRANCHE_DATA, ANDREA_DATA, CELINE_DATA, GUMMI_DATA, KLORANE_DATA, DINASTIA_DATA, LASCA_DATA, JUTURNA_DATA, ENGRACIA_DATA, BAMERTA_DATA, CHAPA_DATA, RADA_DATA, REPRISE_DATA, NEMOLA_DATA, TIGRESS_DATA, AIZERE_DATA, BILLA_DATA, MILKYWAY_DATA, MINILLA_DATA, VEGA_DATA, VANILLA_DATA, DELMAR_DATA, FURONDA_DATA, NADEL_DATA, MALATI_DATA, GLO_DATA, MINOLA_DATA, OPHELIA_DATA, ZIVANKA_DATA, EVITA_DATA, NATALY_DATA, ZOYA_DATA, AIGERIM_DATA, VIREA_DATA, EMILY_DATA, KUGISAKI_DATA, BERMUDA_DATA, TUMAR_DATA, MALKY_DATA, ESTEVA_DATA, DAMITA_DATA, MEGREZ_DATA, ISMAT_DATA, KOLACHELLA_DATA, REBECCA_DATA, ANGEL_DATA, EMILIE_DATA, MAYA_DATA, VERA_DATA, MARSALINA_DATA, WUNDEBA_DATA, GATITA_DATA, MELISSA_DATA, LEYSAN_DATA, KSENIA_DATA, CONSTANCE_DATA, MICA_DATA, DIANA_DATA, IRINA_DATA, KATY_DATA, RUSALKA_DATA, EMANUELLA_DATA, KASABIA_DATA, ELIZAVETA_DATA, HANNA_DATA, VANESSA_DATA, DARIA_DATA, MONIKA_DATA, TONYA_DATA, PRESTIGE_DATA, ALESIA_DATA, ALPHINA_DATA, BIANCA_DATA, AVRELIA_DATA, ANGELICA_DATA, EMANUELLALONDON_DATA, POLINA_DATA, CRELIA_DATA, MIZONA_DATA, GALE_DATA, ANNANEWYORK_DATA, LUCIA_DATA, NERO_DATA, MARTINA_DATA, TORY_DATA, JAZMINE_DATA, KETIA_DATA, MANUELLA_DATA, TARA_DATA, PRIVA_DATA, MALIASCOTT_DATA, RIVIERA_DATA, MISSANDEI_DATA, LUANITA_DATA, TAYLA_DATA, PRIYANKA_DATA, ROUX_DATA, BARBARA_DATA, SALMA_DATA, JADE_DATA, KAPI_DATA, MANON_DATA, ELODIE_DATA, CHLOE_DATA, AMELIE_DATA, CAMILLE_DATA, POLLEE_DATA, ROMILLY_DATA, LOTTE_DATA, NADIA_DATA, NAYLA_DATA, NAIROBY_DATA, VASIA_DATA, LEIFA_DATA, KELRI_DATA, SIRENA_DATA, MILE_DATA, TYRA_DATA, TESS_DATA, TARLA_DATA, MARVEL_DATA, CAMEO_DATA, GIGI_DATA, MAYALONDON_DATA, BEGOWY_DATA, NIRANYA_DATA, MELLOW_DATA, KLAUDIA_DATA, APELSINA_DATA, HERLEEN_DATA, KAROLINA_DATA, GABRIELA_DATA, LESLY_DATA, SABINA_DATA, WAVERLEY_DATA, ELISABETH_DATA, ELISABETH2_DATA, CORALE_DATA, HOPE_DATA, BENICIA_DATA, EVAVIP_DATA, SHARA_DATA, BELCONTI_DATA, REN_DATA, SHARON_DATA, ELBE_DATA, RUFA_DATA, ALLANA_DATA, LOUISE_DATA, ONDA_DATA, RODERICA_DATA, ANITKA_DATA, LAVERCA_DATA, MEREYA_DATA, BOGDANA_DATA, JOVITA_DATA, DAIKIRI_DATA, AURORA_DATA, IDA_DATA, LEAH_DATA, ALICE_DATA, SASHA_DATA, BEA_DATA, CAROLINA_DATA, KSENIAVIP_DATA,...FAKE_MODELS];
+const MODELS = [JULIA_DATA, LUISA_DATA, AIRA_DATA, ANASTASIIA_DATA, SKYLAH_DATA, ELDORA_DATA, LUNA_DATA, AALIYAH_DATA, KENDAL_DATA, ALICIA_DATA, ABBEY_DATA, AVRORA_DATA, PAVANA_DATA, BAYLA_DATA, ADRIANA_DATA, LEYLA_DATA, RUNALDA_DATA, TETIANA_DATA, RAVEN_DATA, MAIAN_DATA, TANIA_DATA, ESTELLE_DATA, ESMERALDA_DATA, NASTYA_DATA, NADINE_DATA, SOUTH_DATA, AMINA_DATA, SELENA_DATA, MAURA_DATA, CELESTE_DATA, GRACE_DATA, KOA_DATA, LIVIA_DATA, EMMA_DATA, HELENA_DATA, EMILIANA_DATA, ZENDAYA_DATA, KAMILA_DATA, KETANA_DATA, ISA_DATA, LEENA_DATA, RACHEL_DATA, SOFIA_DATA, SILLA_DATA, LOLA_DATA, ISABELLA_DATA, GARUDA_DATA, CANTU_DATA, GELATO_DATA, YOSHI_DATA, MEILYN_DATA, TAVRIA_DATA, LUMONA_DATA, EUPHORIA_DATA, ZOMELA_DATA, KARMELITA_DATA, MERCEDES_DATA, SAVANNAH_DATA, CAPA_DATA, COLENIA_DATA, IVY_DATA, CORESSA_DATA, RIONA_DATA, SHAE_DATA, DEBINI_DATA, LAUREN_DATA, KRETA_DATA, CATRINA_DATA, ESMIRA_DATA, NEMUNA_DATA, SAVAGE_DATA, AVA_DATA, PAULA_DATA, TALISTA_DATA, DIAMOND_DATA, APRILINA_DATA, MATRIX_DATA, BELVA_DATA, ANGELIN_DATA, WEIZEL_DATA, MEARA_DATA, ELARA_DATA, TWILIGHT_DATA, SAVANA_DATA, ALDARI_DATA, LINDA_DATA, AGAVA_DATA, MIKAMI_DATA, DARISTE_DATA, MEL_DATA, MERCURY_DATA, BELLORIA_DATA, MAINE_DATA, BECCA_DATA, CAROLYN_DATA, EVA_DATA, STELLARIA_DATA, ALISA_DATA, AMANDA_DATA, KITTY_DATA, DOLIKA_DATA, HOLIKA_DATA, LIANNE_DATA, DELIGHT_DATA, EGERIA_DATA, CEPURA_DATA, KELLY_DATA, MAPLE_DATA, TEJANA_DATA, TERESA_DATA, GIDRIA_DATA, VENTANA_DATA, ZARAH_DATA, KIRA_DATA, MOJO_DATA, BOUNTY_DATA, LIKORIS_DATA, MALINA_DATA, COLIEN_DATA, COBRA_DATA, VALESKA_DATA, DYSIS_DATA, ENRIKETA_DATA, SVETLANA_DATA, YUNITA_DATA, TAHLIA_DATA, MANNU_DATA, ZERIVA_DATA, LAVATERRA_DATA, MANZANA_DATA, BAILEY_DATA, PHYLLIS_DATA, GIULIA_DATA, AISHA_DATA, YAROSLAVA_DATA, CHAVELA_DATA, IEVA_DATA, ANNA_DATA, ANGELINA_DATA, BRENDA_DATA, MANORI_DATA, MANTERRA_DATA, MILEVA_DATA, ROSE_DATA, FRANCESCA_DATA, FRANCHE_DATA, ANDREA_DATA, CELINE_DATA, GUMMI_DATA, KLORANE_DATA, DINASTIA_DATA, LASCA_DATA, JUTURNA_DATA, ENGRACIA_DATA, BAMERTA_DATA, CHAPA_DATA, RADA_DATA, REPRISE_DATA, NEMOLA_DATA, TIGRESS_DATA, AIZERE_DATA, BILLA_DATA, MILKYWAY_DATA, MINILLA_DATA, VEGA_DATA, VANILLA_DATA, DELMAR_DATA, FURONDA_DATA, NADEL_DATA, MALATI_DATA, GLO_DATA, MINOLA_DATA, OPHELIA_DATA, ZIVANKA_DATA, EVITA_DATA, NATALY_DATA, ZOYA_DATA, AIGERIM_DATA, VIREA_DATA, EMILY_DATA, KUGISAKI_DATA, BERMUDA_DATA, TUMAR_DATA, MALKY_DATA, ESTEVA_DATA, DAMITA_DATA, MEGREZ_DATA, ISMAT_DATA, KOLACHELLA_DATA, REBECCA_DATA, ANGEL_DATA, EMILIE_DATA, MAYA_DATA, VERA_DATA, MARSALINA_DATA, WUNDEBA_DATA, GATITA_DATA, MELISSA_DATA, LEYSAN_DATA, KSENIA_DATA, CONSTANCE_DATA, MICA_DATA, DIANA_DATA, IRINA_DATA, KATY_DATA, RUSALKA_DATA, EMANUELLA_DATA, KASABIA_DATA, ELIZAVETA_DATA, HANNA_DATA, VANESSA_DATA, DARIA_DATA, MONIKA_DATA, TONYA_DATA, PRESTIGE_DATA, ALESIA_DATA, ALPHINA_DATA, AVRELIA_DATA, ANGELICA_DATA, EMANUELLALONDON_DATA, POLINA_DATA, CRELIA_DATA, MIZONA_DATA, GALE_DATA, ANNANEWYORK_DATA, LUCIA_DATA, NERO_DATA, MARTINA_DATA, TORY_DATA, JAZMINE_DATA, KETIA_DATA, MANUELLA_DATA, TARA_DATA, PRIVA_DATA, MALIASCOTT_DATA, RIVIERA_DATA, MISSANDEI_DATA, LUANITA_DATA, TAYLA_DATA, PRIYANKA_DATA, ROUX_DATA, BARBARA_DATA, SALMA_DATA, JADE_DATA, KAPI_DATA, MANON_DATA, ELODIE_DATA, CHLOE_DATA, AMELIE_DATA, CAMILLE_DATA, POLLEE_DATA, ROMILLY_DATA, LOTTE_DATA, NADIA_DATA, NAYLA_DATA, NAIROBY_DATA, VASIA_DATA, LEIFA_DATA, KELRI_DATA, SIRENA_DATA, MILE_DATA, TYRA_DATA, TESS_DATA, TARLA_DATA, MARVEL_DATA, CAMEO_DATA, GIGI_DATA, MAYALONDON_DATA, BEGOWY_DATA, NIRANYA_DATA, MELLOW_DATA, KLAUDIA_DATA, APELSINA_DATA, HERLEEN_DATA, KAROLINA_DATA, GABRIELA_DATA, LESLY_DATA, SABINA_DATA, WAVERLEY_DATA, ELISABETH_DATA, ELISABETH2_DATA, CORALE_DATA, HOPE_DATA, BENICIA_DATA, EVAVIP_DATA, SHARA_DATA, BELCONTI_DATA, REN_DATA, SHARON_DATA, ELBE_DATA, RUFA_DATA, ALLANA_DATA, LOUISE_DATA, ONDA_DATA, RODERICA_DATA, ANITKA_DATA, LAVERCA_DATA, MEREYA_DATA, BOGDANA_DATA, JOVITA_DATA, DAIKIRI_DATA, AURORA_DATA, IDA_DATA, LEAH_DATA, ALICE_DATA, SASHA_DATA, BEA_DATA, CAROLINA_DATA, KORNELIA_DATA, KATJA_DATA, LENNOX_DATA, SIMONA_DATA, KINIKI_DATA, BETTA_DATA, EVELORA_DATA, LEONORA_DATA, BAFA_DATA, BAZETTE_DATA, MELITA_DATA, DELPHINE_DATA, EIRA_DATA, KSENIAVIP_DATA,...FAKE_MODELS];
 
-module.exports = { MODELS, JULIA_DATA, LUISA_DATA, AIRA_DATA, ANASTASIIA_DATA, SKYLAH_DATA, ELDORA_DATA, LUNA_DATA, AALIYAH_DATA, KENDAL_DATA, ALICIA_DATA, ABBEY_DATA, AVRORA_DATA, PAVANA_DATA, BAYLA_DATA, ADRIANA_DATA, LEYLA_DATA, RUNALDA_DATA, TETIANA_DATA, RAVEN_DATA, MAIAN_DATA, TANIA_DATA, ESTELLE_DATA, ESMERALDA_DATA, NASTYA_DATA, NADINE_DATA, SOUTH_DATA, AMINA_DATA, SELENA_DATA, MAURA_DATA, CELESTE_DATA, GRACE_DATA, KOA_DATA, LIVIA_DATA, EMMA_DATA, HELENA_DATA, EMILIANA_DATA, ZENDAYA_DATA, KAMILA_DATA, KETANA_DATA, ISA_DATA, LEENA_DATA, RACHEL_DATA, SOFIA_DATA, SILLA_DATA, LOLA_DATA, ISABELLA_DATA, GARUDA_DATA, CANTU_DATA, GELATO_DATA, YOSHI_DATA, MEILYN_DATA, TAVRIA_DATA, LUMONA_DATA, EUPHORIA_DATA, ZOMELA_DATA, KARMELITA_DATA, MERCEDES_DATA, SAVANNAH_DATA, CAPA_DATA, COLENIA_DATA, IVY_DATA, CORESSA_DATA, RIONA_DATA, SHAE_DATA, DEBINI_DATA, LAUREN_DATA, KRETA_DATA, CATRINA_DATA, ESMIRA_DATA, NEMUNA_DATA, SAVAGE_DATA, AVA_DATA, PAULA_DATA, TALISTA_DATA, DIAMOND_DATA, APRILINA_DATA, MATRIX_DATA, BELVA_DATA, ANGELIN_DATA, WEIZEL_DATA, MEARA_DATA, ELARA_DATA, TWILIGHT_DATA, SAVANA_DATA, ALDARI_DATA, LINDA_DATA, AGAVA_DATA, MIKAMI_DATA, DARISTE_DATA, MEL_DATA, MERCURY_DATA, BELLORIA_DATA, MAINE_DATA, BECCA_DATA, BELAGIO_DATA, CAROLYN_DATA, EVA_DATA, STELLARIA_DATA, ALISA_DATA, AMANDA_DATA, KITTY_DATA, DOLIKA_DATA, HOLIKA_DATA, LIANNE_DATA, DELIGHT_DATA, EGERIA_DATA, CEPURA_DATA, KELLY_DATA, MAPLE_DATA, TEJANA_DATA, TERESA_DATA, GIDRIA_DATA, VENTANA_DATA, ZARAH_DATA, KIRA_DATA, MOJO_DATA, BOUNTY_DATA, LIKORIS_DATA, MALINA_DATA, COLIEN_DATA, COBRA_DATA, VALESKA_DATA, DYSIS_DATA, ENRIKETA_DATA, SVETLANA_DATA, YUNITA_DATA, TAHLIA_DATA, MANNU_DATA, ZERIVA_DATA, LAVATERRA_DATA, MANZANA_DATA, BAILEY_DATA, PHYLLIS_DATA, GIULIA_DATA, AISHA_DATA, YAROSLAVA_DATA, CHAVELA_DATA, IEVA_DATA, ANNA_DATA, ANGELINA_DATA, BRENDA_DATA, MANORI_DATA, MANTERRA_DATA, MILEVA_DATA, ROSE_DATA, FRANCESCA_DATA, FRANCHE_DATA, ANDREA_DATA, CELINE_DATA, GUMMI_DATA, KLORANE_DATA, DINASTIA_DATA, LASCA_DATA, JUTURNA_DATA, ENGRACIA_DATA, BAMERTA_DATA, CHAPA_DATA, RADA_DATA, REPRISE_DATA, NEMOLA_DATA, TIGRESS_DATA, AIZERE_DATA, BILLA_DATA, MILKYWAY_DATA, MINILLA_DATA, VEGA_DATA, VANILLA_DATA, DELMAR_DATA, FURONDA_DATA, NADEL_DATA, MALATI_DATA, GLO_DATA, MINOLA_DATA, OPHELIA_DATA, ZIVANKA_DATA, EVITA_DATA, NATALY_DATA, ZOYA_DATA, AIGERIM_DATA, VIREA_DATA, EMILY_DATA, KUGISAKI_DATA, BERMUDA_DATA, TUMAR_DATA, MALKY_DATA, ESTEVA_DATA, DAMITA_DATA, MEGREZ_DATA, ISMAT_DATA, KOLACHELLA_DATA, REBECCA_DATA, ANGEL_DATA, EMILIE_DATA, MAYA_DATA, VERA_DATA, MARSALINA_DATA, WUNDEBA_DATA, GATITA_DATA, MELISSA_DATA, LEYSAN_DATA, KSENIA_DATA, CONSTANCE_DATA, MICA_DATA, DIANA_DATA, VERADUBAI_DATA, IRINA_DATA, KATY_DATA, RUSALKA_DATA, EMANUELLA_DATA, KASABIA_DATA, ELIZAVETA_DATA, HANNA_DATA, VANESSA_DATA, DARIA_DATA, MONIKA_DATA, TONYA_DATA, PRESTIGE_DATA, ALESIA_DATA, ALPHINA_DATA, BIANCA_DATA, AVRELIA_DATA, ANGELICA_DATA, EMANUELLALONDON_DATA, POLINA_DATA, CRELIA_DATA, MIZONA_DATA, GALE_DATA, ANNANEWYORK_DATA, LUCIA_DATA, NERO_DATA, MARTINA_DATA, TORY_DATA, JAZMINE_DATA, KETIA_DATA, MANUELLA_DATA, TARA_DATA, PRIVA_DATA, MALIASCOTT_DATA, RIVIERA_DATA, MISSANDEI_DATA, LUANITA_DATA, TAYLA_DATA, PRIYANKA_DATA, ROUX_DATA, BARBARA_DATA, SALMA_DATA, JADE_DATA, KAPI_DATA, MANON_DATA, ELODIE_DATA, CHLOE_DATA, AMELIE_DATA, CAMILLE_DATA, POLLEE_DATA, ROMILLY_DATA, LOTTE_DATA, NADIA_DATA, NAYLA_DATA, NAIROBY_DATA, VASIA_DATA, LEIFA_DATA, KELRI_DATA, SIRENA_DATA, MILE_DATA, TYRA_DATA, TESS_DATA, TARLA_DATA, MARVEL_DATA, CAMEO_DATA, GIGI_DATA, MAYALONDON_DATA, BEGOWY_DATA, NIRANYA_DATA, MELLOW_DATA, KLAUDIA_DATA, APELSINA_DATA, HERLEEN_DATA, KAROLINA_DATA, GABRIELA_DATA, LESLY_DATA, SABINA_DATA, WAVERLEY_DATA, ELISABETH_DATA, ELISABETH2_DATA, CORALE_DATA, HOPE_DATA, BENICIA_DATA, EVAVIP_DATA, SHARA_DATA, BELCONTI_DATA, REN_DATA, SHARON_DATA, ELBE_DATA, RUFA_DATA, ALLANA_DATA, LOUISE_DATA, ONDA_DATA, RODERICA_DATA, ANITKA_DATA, LAVERCA_DATA, MEREYA_DATA, BOGDANA_DATA, JOVITA_DATA, DAIKIRI_DATA, AURORA_DATA, IDA_DATA, LEAH_DATA, ALICE_DATA, SASHA_DATA, BEA_DATA, CAROLINA_DATA, THAENA_DATA, KSENIAVIP_DATA, VIP_TEASER_MODELS, SERVICES, NATIONALITIES, STATIONS, CITIES, CATEGORIES, NAMES_F };
+module.exports = { MODELS, JULIA_DATA, LUISA_DATA, AIRA_DATA, ANASTASIIA_DATA, SKYLAH_DATA, ELDORA_DATA, LUNA_DATA, AALIYAH_DATA, KENDAL_DATA, ALICIA_DATA, ABBEY_DATA, AVRORA_DATA, PAVANA_DATA, BAYLA_DATA, ADRIANA_DATA, LEYLA_DATA, RUNALDA_DATA, TETIANA_DATA, RAVEN_DATA, MAIAN_DATA, TANIA_DATA, ESTELLE_DATA, ESMERALDA_DATA, NASTYA_DATA, NADINE_DATA, SOUTH_DATA, AMINA_DATA, SELENA_DATA, MAURA_DATA, CELESTE_DATA, GRACE_DATA, KOA_DATA, LIVIA_DATA, EMMA_DATA, HELENA_DATA, EMILIANA_DATA, ZENDAYA_DATA, KAMILA_DATA, KETANA_DATA, ISA_DATA, LEENA_DATA, RACHEL_DATA, SOFIA_DATA, SILLA_DATA, LOLA_DATA, ISABELLA_DATA, GARUDA_DATA, CANTU_DATA, GELATO_DATA, YOSHI_DATA, MEILYN_DATA, TAVRIA_DATA, LUMONA_DATA, EUPHORIA_DATA, ZOMELA_DATA, KARMELITA_DATA, MERCEDES_DATA, SAVANNAH_DATA, CAPA_DATA, COLENIA_DATA, IVY_DATA, CORESSA_DATA, RIONA_DATA, SHAE_DATA, DEBINI_DATA, LAUREN_DATA, KRETA_DATA, CATRINA_DATA, ESMIRA_DATA, NEMUNA_DATA, SAVAGE_DATA, AVA_DATA, PAULA_DATA, TALISTA_DATA, DIAMOND_DATA, APRILINA_DATA, MATRIX_DATA, BELVA_DATA, ANGELIN_DATA, WEIZEL_DATA, MEARA_DATA, ELARA_DATA, TWILIGHT_DATA, SAVANA_DATA, ALDARI_DATA, LINDA_DATA, AGAVA_DATA, MIKAMI_DATA, DARISTE_DATA, MEL_DATA, MERCURY_DATA, BELLORIA_DATA, MAINE_DATA, BECCA_DATA, CAROLYN_DATA, EVA_DATA, STELLARIA_DATA, ALISA_DATA, AMANDA_DATA, KITTY_DATA, DOLIKA_DATA, HOLIKA_DATA, LIANNE_DATA, DELIGHT_DATA, EGERIA_DATA, CEPURA_DATA, KELLY_DATA, MAPLE_DATA, TEJANA_DATA, TERESA_DATA, GIDRIA_DATA, VENTANA_DATA, ZARAH_DATA, KIRA_DATA, MOJO_DATA, BOUNTY_DATA, LIKORIS_DATA, MALINA_DATA, COLIEN_DATA, COBRA_DATA, VALESKA_DATA, DYSIS_DATA, ENRIKETA_DATA, SVETLANA_DATA, YUNITA_DATA, TAHLIA_DATA, MANNU_DATA, ZERIVA_DATA, LAVATERRA_DATA, MANZANA_DATA, BAILEY_DATA, PHYLLIS_DATA, GIULIA_DATA, AISHA_DATA, YAROSLAVA_DATA, CHAVELA_DATA, IEVA_DATA, ANNA_DATA, ANGELINA_DATA, BRENDA_DATA, MANORI_DATA, MANTERRA_DATA, MILEVA_DATA, ROSE_DATA, FRANCESCA_DATA, FRANCHE_DATA, ANDREA_DATA, CELINE_DATA, GUMMI_DATA, KLORANE_DATA, DINASTIA_DATA, LASCA_DATA, JUTURNA_DATA, ENGRACIA_DATA, BAMERTA_DATA, CHAPA_DATA, RADA_DATA, REPRISE_DATA, NEMOLA_DATA, TIGRESS_DATA, AIZERE_DATA, BILLA_DATA, MILKYWAY_DATA, MINILLA_DATA, VEGA_DATA, VANILLA_DATA, DELMAR_DATA, FURONDA_DATA, NADEL_DATA, MALATI_DATA, GLO_DATA, MINOLA_DATA, OPHELIA_DATA, ZIVANKA_DATA, EVITA_DATA, NATALY_DATA, ZOYA_DATA, AIGERIM_DATA, VIREA_DATA, EMILY_DATA, KUGISAKI_DATA, BERMUDA_DATA, TUMAR_DATA, MALKY_DATA, ESTEVA_DATA, DAMITA_DATA, MEGREZ_DATA, ISMAT_DATA, KOLACHELLA_DATA, REBECCA_DATA, ANGEL_DATA, EMILIE_DATA, MAYA_DATA, VERA_DATA, MARSALINA_DATA, WUNDEBA_DATA, GATITA_DATA, MELISSA_DATA, LEYSAN_DATA, KSENIA_DATA, CONSTANCE_DATA, MICA_DATA, DIANA_DATA, VERADUBAI_DATA, IRINA_DATA, KATY_DATA, RUSALKA_DATA, EMANUELLA_DATA, KASABIA_DATA, ELIZAVETA_DATA, HANNA_DATA, VANESSA_DATA, DARIA_DATA, MONIKA_DATA, TONYA_DATA, PRESTIGE_DATA, ALESIA_DATA, ALPHINA_DATA, AVRELIA_DATA, ANGELICA_DATA, EMANUELLALONDON_DATA, POLINA_DATA, CRELIA_DATA, MIZONA_DATA, GALE_DATA, ANNANEWYORK_DATA, LUCIA_DATA, NERO_DATA, MARTINA_DATA, TORY_DATA, JAZMINE_DATA, KETIA_DATA, MANUELLA_DATA, TARA_DATA, PRIVA_DATA, MALIASCOTT_DATA, RIVIERA_DATA, MISSANDEI_DATA, LUANITA_DATA, TAYLA_DATA, PRIYANKA_DATA, ROUX_DATA, BARBARA_DATA, SALMA_DATA, JADE_DATA, KAPI_DATA, MANON_DATA, ELODIE_DATA, CHLOE_DATA, AMELIE_DATA, CAMILLE_DATA, POLLEE_DATA, ROMILLY_DATA, LOTTE_DATA, NADIA_DATA, NAYLA_DATA, NAIROBY_DATA, VASIA_DATA, LEIFA_DATA, KELRI_DATA, SIRENA_DATA, MILE_DATA, TYRA_DATA, TESS_DATA, TARLA_DATA, MARVEL_DATA, CAMEO_DATA, GIGI_DATA, MAYALONDON_DATA, BEGOWY_DATA, NIRANYA_DATA, MELLOW_DATA, KLAUDIA_DATA, APELSINA_DATA, HERLEEN_DATA, KAROLINA_DATA, GABRIELA_DATA, LESLY_DATA, SABINA_DATA, WAVERLEY_DATA, ELISABETH_DATA, ELISABETH2_DATA, CORALE_DATA, HOPE_DATA, BENICIA_DATA, EVAVIP_DATA, SHARA_DATA, BELCONTI_DATA, REN_DATA, SHARON_DATA, ELBE_DATA, RUFA_DATA, ALLANA_DATA, LOUISE_DATA, ONDA_DATA, RODERICA_DATA, ANITKA_DATA, LAVERCA_DATA, MEREYA_DATA, BOGDANA_DATA, JOVITA_DATA, DAIKIRI_DATA, AURORA_DATA, IDA_DATA, LEAH_DATA, ALICE_DATA, SASHA_DATA, BEA_DATA, CAROLINA_DATA, KORNELIA_DATA, KATJA_DATA, LENNOX_DATA, SIMONA_DATA, KINIKI_DATA, BETTA_DATA, EVELORA_DATA, LEONORA_DATA, BAFA_DATA, BAZETTE_DATA, MELITA_DATA, DELPHINE_DATA, EIRA_DATA, THAENA_DATA, KSENIAVIP_DATA, VIP_TEASER_MODELS, SERVICES, NATIONALITIES, STATIONS, CITIES, CATEGORIES, NAMES_F };
