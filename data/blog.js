@@ -6,6 +6,114 @@
 // for any post with no sections.
 const BLOG_POSTS = [
   {
+    slug: 'incall-vs-outcall-whats-the-difference',
+    title: 'Incall vs Outcall: What\'s the Difference and Which Should You Choose?',
+    excerpt: 'Incall or outcall — what\'s the actual difference, and which one suits your booking? Here\'s a straightforward guide to both, and how to decide.',
+    date: '2026-12-15',
+    image: 'incall-vs-outcall-whats-the-difference.webp',
+    published: true,
+    intro: [
+      "It's one of the first things you'll see on almost every profile, and one of the first questions clients ask us directly: incall or outcall? The two terms describe something simple — who's travelling to whom — but the choice between them actually changes quite a bit about how your evening unfolds.",
+      "Here's a clear breakdown of both, so you can book with confidence rather than guessing.",
+    ],
+    sections: [
+      {
+        heading: 'Incall: You Come to Her',
+        id: 'incall-you-come-to-her',
+        paragraphs: [
+          "An incall booking means you visit a location chosen by your companion — typically a private apartment or a hotel suite she's arranged herself. You're told the address once the booking is confirmed, and you make your own way there.",
+          "The appeal is simplicity and often a lower rate: she's not factoring in travel time or transport, and the setting is one she already knows well. It also tends to suit a shorter, more spontaneous booking, since there's no need to coordinate a hotel room or wait for her to arrive.",
+        ],
+      },
+      {
+        heading: 'Outcall: She Comes to You',
+        id: 'outcall-she-comes-to-you',
+        paragraphs: [
+          "An outcall booking is the reverse — your companion travels to a location you choose, almost always a hotel room, though some clients arrange it to a private residence. You give the address and time when booking, and she arrives at the agreed moment.",
+          "This is the more common choice for business travellers, clients staying at a hotel, or anyone who simply prefers to stay in their own space for the evening. It usually carries a slightly higher rate to account for travel, and most of our companions ask for a little more advance notice than they would for an incall.",
+        ],
+      },
+      {
+        heading: 'Not Every Profile Offers Both',
+        id: 'not-every-profile-offers-both',
+        paragraphs: [
+          "Some companions only offer one or the other, and it's worth checking before you get attached to a particular profile. A model who outcalls only won't have an address to send you, and one who incalls only generally can't travel to your hotel, however short the distance.",
+          'Each <a href="/models/">profile</a> lists exactly which she offers, along with separate incall and outcall rates where they differ — so always check the specific companion\'s page rather than assuming.',
+        ],
+      },
+      {
+        heading: "Don't Confuse Outcall With Travel",
+        id: 'dont-confuse-outcall-with-travel',
+        paragraphs: [
+          "An outcall within the same city is a different thing from a companion travelling to meet you somewhere else entirely — a different city, or even a different country. If you're planning a trip and want a specific companion to join you away from her usual base, that's a travel booking, not a standard outcall, and it needs to be arranged separately with plenty of notice.",
+          'Our <a href="/concierge/">Paradise Concierge</a> service handles exactly this kind of arrangement if you\'re planning ahead for a trip.',
+        ],
+      },
+      {
+        heading: 'So, Which Should You Choose?',
+        id: 'so-which-should-you-choose',
+        paragraphs: [
+          "There's no universally \"right\" answer — it genuinely depends on your plans. Staying at a hotel and want to keep the evening entirely in your own space? Outcall. Prefer somewhere already set up, or want a slightly lower rate? Incall. Either way, confirming the details in advance — including which one your chosen companion actually offers — makes for a far smoother booking.",
+          'Ready to book? Browse our <a href="/models/">full roster</a> and check each profile for incall/outcall availability, or message our team directly and we\'ll confirm what\'s possible for the companion you have in mind.',
+        ],
+      },
+    ],
+  },
+
+  {
+    slug: 'how-duo-and-bi-duo-bookings-work',
+    title: 'How Duo & Bi-Duo Bookings Work',
+    excerpt: 'Thinking about booking two companions for the same evening? Here\'s exactly how Duo and Bi-Duo bookings work, how they\'re priced, and how they differ from a couples booking.',
+    date: '2026-12-12',
+    image: 'how-duo-and-bi-duo-bookings-work.webp',
+    published: true,
+    intro: [
+      "A Duo or Bi-Duo booking means exactly what it sounds like: two companions, one evening, arranged together rather than one at a time. It's one of our more requested bookings, and also one of the most misunderstood — so here's a clear explanation of what it actually involves.",
+      'If you\'ve been eyeing a <a href="/models/">profile</a> wondering whether this is even possible, the short answer is: often, yes.',
+    ],
+    sections: [
+      {
+        heading: 'Duo vs Bi-Duo: The Actual Difference',
+        id: 'duo-vs-bi-duo-the-actual-difference',
+        paragraphs: [
+          "A Duo booking means two companions join you for the same booking, each interacting with you individually. A Bi-Duo booking is the same arrangement, but with companions who are also open to interacting with each other — a meaningfully different dynamic, and one most clients specifically ask for by name.",
+          "Not every companion who offers one offers the other. Plenty list DUO as a service, fewer explicitly list Bi-Duo — check the individual profile's services list rather than assuming, since the two aren't interchangeable.",
+        ],
+      },
+      {
+        heading: 'How It\'s Priced',
+        id: 'how-its-priced',
+        paragraphs: [
+          "Most profiles list Duo or Bi-Duo as an extra service with its own fixed price, on top of each companion's standard hourly rate — so you're generally looking at two full rates plus a smaller add-on fee for the arrangement itself, rather than a simple two-for-one rate.",
+          "Exact figures vary by profile, so check both companions' listed extras before booking — if you have a specific pair in mind, it's worth confirming both prices add up the way you expect before the evening arrives.",
+        ],
+      },
+      {
+        heading: 'Booking Two Companions Together',
+        id: 'booking-two-companions-together',
+        paragraphs: [
+          "The practical side matters more here than for a standard booking. Two companions need to coordinate their schedules, which means Duo and Bi-Duo bookings generally need more advance notice than booking one companion alone — same-day requests are possible but far less reliable.",
+          "If you already know which two companions you'd like, mention both by name when you get in touch and our team will confirm availability for that specific pairing. If you'd rather we suggest a pairing that works well together, that's just as easy — tell us the kind of evening you're planning and we'll recommend accordingly.",
+        ],
+      },
+      {
+        heading: "Duo Isn't the Same as a Couples Booking",
+        id: 'duo-isnt-the-same-as-a-couples-booking',
+        paragraphs: [
+          "Worth clearing up, since the two get confused: a Duo or Bi-Duo booking means two companions for one client. A Couples booking is the opposite — one companion, for two clients. If you and a partner are looking to book a companion together, that's the Couples service listed on many profiles, not Duo.",
+        ],
+      },
+      {
+        heading: 'Ready to Book a Duo or Bi-Duo Evening?',
+        id: 'ready-to-book-a-duo-or-bi-duo-evening',
+        paragraphs: [
+          'Browse our <a href="/models/">full roster</a> and look for DUO or Bi DUO listed among a companion\'s services, or message our team directly with the kind of evening you have in mind — whether that\'s two specific companions you already know, or a pairing you\'d like us to put together.',
+        ],
+      },
+    ],
+  },
+
+  {
     slug: 'slavic-or-brazilian-escorts-which-should-you-choose',
     title: 'Slavic or Brazilian Escorts: Which Should You Choose?',
     excerpt: 'Slavic or Brazilian — it\'s one of the most common questions clients ask when browsing our roster. Here\'s how the two styles actually differ, and how to decide which suits your evening.',
