@@ -6,6 +6,154 @@
 // for any post with no sections.
 const BLOG_POSTS = [
   {
+    slug: 'escorts-in-los-angeles',
+    title: 'Escorts in Los Angeles: Beverly Hills, West Hollywood and Beyond',
+    excerpt: 'Looking for a VIP escort in Los Angeles? Here\'s why LA — from Beverly Hills to West Hollywood — has become one of our newest and most requested destinations.',
+    date: '2026-12-24',
+    image: 'escorts-in-los-angeles.webp',
+    published: true,
+    intro: [
+      "Los Angeles doesn't announce its wealth the way London or Dubai do — it's quieter, spread across canyon hillsides and private clubs rather than a single dense financial district. But between entertainment money, tech capital drifting down from the Bay Area, and a permanent flow of industry executives, it's become one of our fastest-growing destinations on the West Coast.",
+      'Here\'s a closer look at why LA has earned a spot on our <a href="/vip-models/">VIP roster</a>, and what makes a booking here different from anywhere else in the US.',
+    ],
+    sections: [
+      {
+        heading: 'An Industry Town, in the Best Possible Sense',
+        id: 'an-industry-town-in-the-best-possible-sense',
+        paragraphs: [
+          "Entertainment money moves differently to finance money. Studio executives, producers and talent operate on project timelines rather than a fixed office routine, which means clients here often have genuinely unpredictable schedules — a wrap party tonight, a flight to Cannes next week, nothing in between for a month. That unpredictability is exactly why a roster built around discretion and short notice suits Los Angeles so well.",
+          "Add in the tech and venture money that increasingly treats LA as a second base to San Francisco, and you get a client base that's unusually varied for a single American city — equal parts entertainment, finance and founders, most of them travelling without their usual circle.",
+        ],
+      },
+      {
+        heading: 'Beverly Hills and West Hollywood Set the Tone',
+        id: 'beverly-hills-and-west-hollywood-set-the-tone',
+        paragraphs: [
+          "If one address defines a Los Angeles evening, it's Beverly Hills. Dante, the ninth-floor rooftop at The Maybourne, has become the city's reigning favourite for cocktails with a view, while Gemma at the Waldorf Astoria — a recent addition on the 12th floor — looks straight across to the Hollywood Hills.",
+          "A short drive away, West Hollywood brings its own version of the same energy. Harriet's Rooftop at 1 Hotel is the name that keeps coming up for a sunset drink, and the stretch of Sunset Boulevard running through it remains one of the most recognisable backdrops for a night out anywhere in the city.",
+        ],
+      },
+      {
+        heading: "A Dining Scene That's Finally Getting Its Due",
+        id: 'a-dining-scene-thats-finally-getting-its-due',
+        paragraphs: [
+          "Los Angeles has quietly become serious Michelin territory. Providence in Hollywood and Somni in West Hollywood both hold the full three stars — the first restaurants in the city's history to reach that level — alongside roughly two dozen further starred rooms across the wider Michelin Guide California. For a city once dismissed as all industry and no dining culture, that's a real statement.",
+          "Whether the evening starts with a reservation at one of those rooms or simply a quiet dinner somewhere in the hills, LA rarely struggles to make a date feel like an occasion.",
+        ],
+      },
+      {
+        heading: 'Discretion Comes Naturally in a City Built on It',
+        id: 'discretion-comes-naturally-in-a-city-built-on-it',
+        paragraphs: [
+          "Few industries understand discretion quite like entertainment does. A well-known face meeting a companion in a Beverly Hills hotel lobby or a private Hollywood Hills residence draws exactly the kind of non-reaction this city has perfected over decades — nobody here is in the business of asking questions.",
+          "That same instinct extends to our clients generally, famous or not. Los Angeles hotels and private venues are simply used to hosting people who'd rather their evening stayed quiet, which makes planning here refreshingly straightforward.",
+        ],
+      },
+      {
+        heading: 'So, Is Los Angeles Worth the Trip?',
+        id: 'so-is-los-angeles-worth-the-trip',
+        paragraphs: [
+          "For a city that's only recently joined our roster, LA already makes a strong case — an unusually varied client base, a dining scene now recognised at the very top by Michelin, and a cultural instinct for privacy that most American cities simply don't have.",
+          'Ready to book? Our Los Angeles companions are available through our <a href="/vip-models/">exclusive VIP gallery</a> — message our team with your dates and we\'ll confirm availability. Curious how LA compares to our other US cities? Read our take on <a href="/blog/is-miami-the-best-city-for-vip-escort-meets/">why Miami might be the best city for VIP escort meets</a>.',
+        ],
+      },
+    ],
+  },
+
+  {
+    slug: 'public-gallery-vs-vip-models-how-to-choose',
+    title: 'Public Gallery vs VIP Models: How to Choose',
+    excerpt: 'Not sure whether to browse our public gallery or unlock the VIP catalog? Here\'s exactly what separates the two, and how to decide which one fits what you\'re looking for.',
+    date: '2026-12-21',
+    image: 'public-gallery-vs-vip-models-how-to-choose.webp',
+    published: true,
+    intro: [
+      "New clients ask us some version of this question constantly: what's actually the difference between the public gallery and VIP, and which one should I be looking at? It's a fair question — the two sit side by side on the site, but they work quite differently underneath.",
+      'Here\'s a straightforward breakdown, so you can decide before you start browsing rather than halfway through.',
+    ],
+    sections: [
+      {
+        heading: 'The Public Gallery: Open, Browsable, No Barrier to Entry',
+        id: 'the-public-gallery-open-browsable-no-barrier-to-entry',
+        paragraphs: [
+          'Our <a href="/models/">public gallery</a> is exactly what it sounds like — every profile is visible to anyone who visits the site, with full details, rates and services shown openly. No account, no payment, no waiting. You can filter by city, category or service and start browsing immediately.',
+          "This is genuinely the right starting point for most clients, including first-time ones. The roster is large, varied, and more than capable of covering most requests without ever needing to go further.",
+        ],
+      },
+      {
+        heading: "VIP: A Separate, Closed Catalog",
+        id: 'vip-a-separate-closed-catalog',
+        paragraphs: [
+          'Our <a href="/vip-models/">VIP catalog</a> is a different thing entirely — a closed gallery, hidden from public browsing, visible only to members who\'ve unlocked it. Create a free account, complete a single one-time payment (no subscription, no recurring charge), and the full VIP roster opens up immediately and stays open.',
+          "The companions themselves are also different — some split their time across multiple cities, some are based somewhere our public roster doesn't reach yet (Los Angeles and Amsterdam, for instance, are currently VIP-only), and all of them have chosen the extra layer of privacy that comes with not being listed publicly anywhere on the site.",
+        ],
+      },
+      {
+        heading: "It's Not About Which Is 'Better'",
+        id: 'its-not-about-which-is-better',
+        paragraphs: [
+          "A common assumption is that VIP simply means more expensive or more exclusive in some abstract sense — but the real distinction is privacy, not quality. Plenty of clients are perfectly served by the public gallery indefinitely. VIP exists specifically for clients who want an introduction handled with an extra layer of discretion, or who are looking for a companion who only appears in that closed catalog.",
+          "If you're choosing a destination city rather than a specific companion, check which roster actually covers it — some cities, as above, are VIP-only for now.",
+        ],
+      },
+      {
+        heading: 'How to Decide',
+        id: 'how-to-decide',
+        paragraphs: [
+          'Start with the <a href="/models/">public gallery</a> if you want to browse immediately with no commitment — it covers the large majority of our roster and destinations. Move to <a href="/vip-models/">VIP</a> if you specifically want the extra layer of privacy, or if the city or companion you have in mind turns out to only be listed there.',
+          "Either way, our team can confirm availability directly if you're not sure which gallery has what you're looking for — just message us with the city or companion in mind.",
+        ],
+      },
+    ],
+  },
+
+  {
+    slug: 'what-does-gfe-mean',
+    title: 'What Does GFE Mean?',
+    excerpt: 'GFE shows up on almost every profile, but what does it actually mean in practice? Here\'s a clear explanation of the girlfriend experience and what to expect from one.',
+    date: '2026-12-18',
+    image: 'what-does-gfe-mean.webp',
+    published: true,
+    intro: [
+      "It's one of the most-searched terms in this industry, and one of the most commonly misunderstood: GFE. You'll see it listed on the large majority of profiles across our roster, so it's worth knowing exactly what it means before you book.",
+      "Here's a clear, practical explanation — no jargon, no euphemism.",
+    ],
+    sections: [
+      {
+        heading: 'GFE Stands for Girlfriend Experience',
+        id: 'gfe-stands-for-girlfriend-experience',
+        paragraphs: [
+          "At its core, GFE describes a booking built around genuine warmth and connection rather than a purely transactional feel. That means real conversation, affection, eye contact, and a companion who engages with you the way an actual partner would — present, attentive, and clearly enjoying the evening rather than just going through the motions.",
+          "It's less a specific service than an overall approach to the booking, which is exactly why it shows up as a standard listing on the large majority of our profiles rather than something only a handful of specialists offer.",
+        ],
+      },
+      {
+        heading: 'What a GFE Booking Actually Looks Like',
+        id: 'what-a-gfe-booking-actually-looks-like',
+        paragraphs: [
+          "In practice, this tends to suit a particular kind of evening best: dinner somewhere you can actually talk, a relaxed night in rather than a high-energy one, or any booking where the connection itself is the point rather than a backdrop to something else. Kissing, affection and genuine conversation are usually central to it.",
+          "It's worth saying clearly: GFE is about the quality and warmth of the interaction, not a checklist of specific acts — it describes how an evening feels rather than exactly what happens during it. If you have specific expectations beyond that, check a companion's full services list rather than assuming GFE covers everything.",
+        ],
+      },
+      {
+        heading: "GFE vs a Higher-Energy Booking",
+        id: 'gfe-vs-a-higher-energy-booking',
+        paragraphs: [
+          "Not every evening calls for GFE, and that's fine — it's simply one style among several. If you'd rather have a livelier, more sociable night, companions who list themselves under Party Girl or Striptease Escorts, or who mention dancing among their services, tend to bring a noticeably different energy. Neither is more \"authentic\" than the other; they're just suited to different plans.",
+        ],
+      },
+      {
+        heading: 'Finding a GFE Companion',
+        id: 'finding-a-gfe-companion',
+        paragraphs: [
+          'GFE is listed directly on individual profiles across our <a href="/models/">public gallery</a>, so it\'s easy to filter for specifically if that\'s the kind of evening you\'re after. Our <a href="/vip-models/">VIP catalog</a> covers the same ground for clients who\'d prefer a more private introduction.',
+          "Still not sure what to look for? Message our team with the kind of evening you have in mind, and we'll point you toward a companion whose style actually matches it.",
+        ],
+      },
+    ],
+  },
+
+  {
     slug: 'incall-vs-outcall-whats-the-difference',
     title: 'Incall vs Outcall: What\'s the Difference and Which Should You Choose?',
     excerpt: 'Incall or outcall — what\'s the actual difference, and which one suits your booking? Here\'s a straightforward guide to both, and how to decide.',
