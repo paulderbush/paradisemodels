@@ -1231,6 +1231,10 @@
     "photoCount": 11,
     "videoCount": 1
   },
+  "vip-models/Ninelle": {
+    "photoCount": 10,
+    "videoCount": 0
+  },
   "models/Ceres": {
     "photoCount": 9,
     "videoCount": 1
@@ -1254,6 +1258,14 @@
   "models/Kornelia": {
     "photoCount": 19,
     "videoCount": 0
+  },
+  "models/Florinia": {
+    "photoCount": 16,
+    "videoCount": 0
+  },
+  "models/Sienna": {
+    "photoCount": 13,
+    "videoCount": 3
   },
   "models/Katja": {
     "photoCount": 10,
